@@ -1,0 +1,69 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0yIDEyQzIgNy4yODU5NSAyIDQuOTI4OTMgMy40NjQ0NyAzLjQ2NDQ3QzQuOTI4OTMgMiA3LjI4NTk1IDIgMTIgMkMxNi43MTQgMiAxOS4wNzExIDIgMjAuNTM1NSAzLjQ2NDQ3QzIyIDQuOTI4OTMgMjIgNy4yODU5NSAyMiAxMkMyMiAxNi43MTQgMjIgMTkuMDcxMSAyMC41MzU1IDIwLjUzNTVDMTkuMDcxMSAyMiAxNi43MTQgMjIgMTIgMjJDNy4yODU5NSAyMiA0LjkyODkzIDIyIDMuNDY0NDcgMjAuNTM1NUMyIDE5LjA3MTEgMiAxNi43MTQgMiAxMlpNNy41NTQ5NSAxMi43NDU1QzcuMjc2MzIgMTIuNDM5IDYuODAxOTkgMTIuNDE2NCA2LjQ5NTQ5IDEyLjY5NUM2LjE4OSAxMi45NzM3IDYuMTY2NDEgMTMuNDQ4IDYuNDQ1MDQgMTMuNzU0NUw4Ljk0NTA0IDE2LjUwNDVDOS4wODcxOSAxNi42NjA5IDkuMjg4NjkgMTYuNzUgOS41IDE2Ljc1QzkuNzExMzEgMTYuNzUgOS45MTI4MSAxNi42NjA5IDEwLjA1NSAxNi41MDQ1TDEyLjU1NSAxMy43NTQ1QzEyLjgzMzYgMTMuNDQ4IDEyLjgxMSAxMi45NzM3IDEyLjUwNDUgMTIuNjk1QzEyLjE5OCAxMi40MTY0IDExLjcyMzcgMTIuNDM5IDExLjQ0NSAxMi43NDU1TDEwLjI1IDE0LjA2VjhDMTAuMjUgNy41ODU3OSA5LjkxNDIxIDcuMjUgOS41IDcuMjVDOS4wODU3OSA3LjI1IDguNzUgNy41ODU3OSA4Ljc1IDhWMTQuMDZMNy41NTQ5NSAxMi43NDU1Wk0xMS40OTU1IDExLjMwNUMxMS44MDIgMTEuNTgzNiAxMi4yNzYzIDExLjU2MSAxMi41NTUgMTEuMjU0NUwxMy43NSA5LjkzOTk1TDEzLjc1IDE2QzEzLjc1IDE2LjQxNDIgMTQuMDg1OCAxNi43NSAxNC41IDE2Ljc1QzE0LjkxNDIgMTYuNzUgMTUuMjUgMTYuNDE0MiAxNS4yNSAxNkwxNS4yNSA5LjkzOTk1TDE2LjQ0NSAxMS4yNTQ1QzE2LjcyMzcgMTEuNTYxIDE3LjE5OCAxMS41ODM2IDE3LjUwNDUgMTEuMzA1QzE3LjgxMSAxMS4wMjYzIDE3LjgzMzYgMTAuNTUyIDE3LjU1NSAxMC4yNDU1TDE1LjA1NSA3LjQ5NTQ5QzE0LjkxMjggNy4zMzkxNCAxNC43MTEzIDcuMjUgMTQuNSA3LjI1QzE0LjI4ODcgNy4yNSAxNC4wODcyIDcuMzM5MTQgMTMuOTQ1IDcuNDk1NDlMMTEuNDQ1IDEwLjI0NTVDMTEuMTY2NCAxMC41NTIgMTEuMTg5IDExLjAyNjMgMTEuNDk1NSAxMS4zMDVaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iYmxhY2siLz4KPC9zdmc+Cg==)
+class SquareSortVerticalBoldIcon extends StatelessWidget {
+  /// Creates the `square-sort-vertical` icon in the bold style.
+  const SquareSortVerticalBoldIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'square-sort-vertical',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2C16.714 2 19.0711 2 20.5355 3.46447C22 4.92893 22 7.28595 22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12ZM7.55495 12.7455C7.27632 12.439 6.80199 12.4164 6.49549 12.695C6.189 12.9737 6.16641 13.448 6.44504 13.7545L8.94504 16.5045C9.08719 16.6609 9.28869 16.75 9.5 16.75C9.71131 16.75 9.91281 16.6609 10.055 16.5045L12.555 13.7545C12.8336 13.448 12.811 12.9737 12.5045 12.695C12.198 12.4164 11.7237 12.439 11.445 12.7455L10.25 14.06V8C10.25 7.58579 9.91421 7.25 9.5 7.25C9.08579 7.25 8.75 7.58579 8.75 8V14.06L7.55495 12.7455ZM11.4955 11.305C11.802 11.5836 12.2763 11.561 12.555 11.2545L13.75 9.93995L13.75 16C13.75 16.4142 14.0858 16.75 14.5 16.75C14.9142 16.75 15.25 16.4142 15.25 16L15.25 9.93995L16.445 11.2545C16.7237 11.561 17.198 11.5836 17.5045 11.305C17.811 11.0263 17.8336 10.552 17.555 10.2455L15.055 7.49549C14.9128 7.33914 14.7113 7.25 14.5 7.25C14.2887 7.25 14.0872 7.33914 13.945 7.49549L11.445 10.2455C11.1664 10.552 11.189 11.0263 11.4955 11.305Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

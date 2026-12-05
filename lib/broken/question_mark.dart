@@ -1,0 +1,71 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik04IDYuMjk2OUM4IDMuOTIzNzkgOS45NTg3NyAyIDEyLjM3NSAyIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMi4zNzUgMTUuNzUwMVYxMi44ODU1QzEyLjM3NSAxMS42MTk4IDEzLjQ5MDQgMTAuNjQyMiAxNC41OTk1IDkuOTk3NjlDMTUuODg2OCA5LjI0OTcgMTYuNzUgNy44NzIzMSAxNi43NSA2LjI5NjlDMTYuNzUgNS4yMjg3NSAxNi4zNTMyIDQuMjUxNjMgMTUuNjk2NCAzLjUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTEzIDIySDEzLjAwMDEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==)
+class QuestionMarkBrokenIcon extends StatelessWidget {
+  /// Creates the `question-mark` icon in the broken style.
+  const QuestionMarkBrokenIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'question-mark',
+    style: SizzleIconStyle.broken,
+    body:
+        r'''<path d="M8 6.2969C8 3.92379 9.95877 2 12.375 2" stroke-linecap="round" stroke="currentColor"/>
+<path d="M12.375 15.7501V12.8855C12.375 11.6198 13.4904 10.6422 14.5995 9.99769C15.8868 9.2497 16.75 7.87231 16.75 6.2969C16.75 5.22875 16.3532 4.25163 15.6964 3.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M13 22H13.0001" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

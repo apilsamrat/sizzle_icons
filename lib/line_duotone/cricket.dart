@@ -1,0 +1,71 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xNS4yMjEzIDYuNjczNjdMMTguMzUyNCAzLjU0MjU3QzE4LjgxMDYgMy4wODQzNyAxOS40MjE1IDMuMDg0MzcgMTkuODAzNCAzLjQ2NjE3QzIwLjE4NTIgMy44NDgwNyAyMC4xODUyIDQuNDU4OTcgMTkuNzI3IDQuOTE3MTdMMTYuNTk1OSA4LjA0ODI3VjkuNzI4MzdDMTYuNTk1OSAxMC40OTIxIDE2LjM2NjggMTEuMDI2NiAxNS42Nzk1IDExLjcxMzlMNy41MDgyMSAxOS44ODUzQzYuNTkxODEgMjAuODAxNyA1LjI5MzUxIDIwLjcyNTMgNC4zMDA3MSAxOS43MzI1TDMuNTM3MTIgMTguOTY4OUMyLjU0NDMyIDE3Ljk3NjEgMi40Njc5MSAxNi42Nzc4IDMuMzg0MzIgMTUuNzYxNEwxMS41NTU3IDcuNTkwMDdDMTIuMjQzIDYuOTAyNzcgMTIuNzc3NSA2LjY3MzY3IDEzLjU0MTIgNi42NzM2N0gxNS4yMjEzWiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBvcGFjaXR5PSIwLjUiIGQ9Ik0xNS4zNzQ2IDcuODk1NjNMOC42NTQzIDE0LjYxNTlNMTYuNDc4NSAxNi4wMzEzQzE4Ljc1ODQgMTcuMTExMiAxOS4zNTg0IDE3LjcxMTIgMjAuNDM4MyAxOS45OTExTTIxLjI1ODIgMTguMDExMkMyMS4yNTgyIDE5LjU1NzYgMjAuMDA0NiAyMC44MTEyIDE4LjQ1ODIgMjAuODExMkMxNi45MTE4IDIwLjgxMTIgMTUuNjU4MiAxOS41NTc2IDE1LjY1ODIgMTguMDExMkMxNS42NTgyIDE2LjQ2NDggMTYuOTExOCAxNS4yMTEyIDE4LjQ1ODIgMTUuMjExMkMyMC4wMDQ2IDE1LjIxMTIgMjEuMjU4MiAxNi40NjQ4IDIxLjI1ODIgMTguMDExMloiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==)
+class CricketLineDuotoneIcon extends StatelessWidget {
+  /// Creates the `cricket` icon in the lineDuotone style.
+  const CricketLineDuotoneIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'cricket',
+    style: SizzleIconStyle.lineDuotone,
+    body:
+        r'''<path d="M15.2213 6.67367L18.3524 3.54257C18.8106 3.08437 19.4215 3.08437 19.8034 3.46617C20.1852 3.84807 20.1852 4.45897 19.727 4.91717L16.5959 8.04827V9.72837C16.5959 10.4921 16.3668 11.0266 15.6795 11.7139L7.50821 19.8853C6.59181 20.8017 5.29351 20.7253 4.30071 19.7325L3.53712 18.9689C2.54432 17.9761 2.46791 16.6778 3.38432 15.7614L11.5557 7.59007C12.243 6.90277 12.7775 6.67367 13.5412 6.67367H15.2213Z" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M15.3746 7.89563L8.6543 14.6159M16.4785 16.0313C18.7584 17.1112 19.3584 17.7112 20.4383 19.9911M21.2582 18.0112C21.2582 19.5576 20.0046 20.8112 18.4582 20.8112C16.9118 20.8112 15.6582 19.5576 15.6582 18.0112C15.6582 16.4648 16.9118 15.2112 18.4582 15.2112C20.0046 15.2112 21.2582 16.4648 21.2582 18.0112Z" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

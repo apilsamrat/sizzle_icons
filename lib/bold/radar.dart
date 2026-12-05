@@ -1,0 +1,69 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0yMiAxMkMyMiAxNy41MjI4IDE3LjUyMjggMjIgMTIgMjJDNi40NzcxNSAyMiAyIDE3LjUyMjggMiAxMkMyIDYuNDc3MTUgNi40NzcxNSAyIDEyIDJDMTcuNTIyOCAyIDIyIDYuNDc3MTUgMjIgMTJaTTEzLjM1ODQgNi45MzAzM0MxMi42MDQgNi43MjgxNyAxMS44NDU4IDYuNzAxMTYgMTEuMTI1NSA2LjgyMzM4QzEwLjcxNzEgNi44OTI2NyAxMC4zMjk5IDYuNjE3NzkgMTAuMjYwNiA2LjIwOTQxQzEwLjE5MTMgNS44MDEwMyAxMC40NjYyIDUuNDEzODEgMTAuODc0NSA1LjM0NDUyQzExLjgwMzMgNS4xODY5MyAxMi43Nzk2IDUuMjIyMzIgMTMuNzQ2NiA1LjQ4MTQ0QzE3LjM0NjcgNi40NDYwOCAxOS40ODMyIDEwLjE0NjUgMTguNTE4NiAxMy43NDY2QzE3LjU1MzkgMTcuMzQ2NyAxMy44NTM1IDE5LjQ4MzIgMTAuMjUzNCAxOC41MTg2QzYuNjUzMjUgMTcuNTUzOSA0LjUxNjc5IDEzLjg1MzUgNS40ODE0NCAxMC4yNTM0QzUuNjcyMzIgOS41NDA5OCA1Ljk3MDk2IDguODg0NiA2LjM1NTYxIDguMjk3OTVDNi44MDg0OSA3LjYwNzIzIDcuNzEyNTEgNy41NjQ5MSA4LjI3NDA1IDguMDE5NDFMMTIuNDcxOCAxMS40MTdDMTIuNzkzOCAxMS42Nzc2IDEyLjg0MzYgMTIuMTQ5OSAxMi41ODMgMTIuNDcxOEMxMi4zMjI0IDEyLjc5MzggMTEuODUwMSAxMi44NDM2IDExLjUyODIgMTIuNTgzTDcuNDg5MTUgOS4zMTM4OUM3LjI0ODYgOS43MTg0IDcuMDU4NiAxMC4xNjI5IDYuOTMwMzMgMTAuNjQxNkM2LjE4MDEgMTMuNDQxNSA3Ljg0MTY4IDE2LjMxOTQgMTAuNjQxNiAxNy4wNjk3QzEzLjQ0MTUgMTcuODE5OSAxNi4zMTk0IDE2LjE1ODMgMTcuMDY5NyAxMy4zNTg0QzE3LjgxOTkgMTAuNTU4NSAxNi4xNTgzIDcuNjgwNTYgMTMuMzU4NCA2LjkzMDMzWiIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9ImJsYWNrIi8+Cjwvc3ZnPgo=)
+class RadarBoldIcon extends StatelessWidget {
+  /// Creates the `radar` icon in the bold style.
+  const RadarBoldIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'radar',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12ZM13.3584 6.93033C12.604 6.72817 11.8458 6.70116 11.1255 6.82338C10.7171 6.89267 10.3299 6.61779 10.2606 6.20941C10.1913 5.80103 10.4662 5.41381 10.8745 5.34452C11.8033 5.18693 12.7796 5.22232 13.7466 5.48144C17.3467 6.44608 19.4832 10.1465 18.5186 13.7466C17.5539 17.3467 13.8535 19.4832 10.2534 18.5186C6.65325 17.5539 4.51679 13.8535 5.48144 10.2534C5.67232 9.54098 5.97096 8.8846 6.35561 8.29795C6.80849 7.60723 7.71251 7.56491 8.27405 8.01941L12.4718 11.417C12.7938 11.6776 12.8436 12.1499 12.583 12.4718C12.3224 12.7938 11.8501 12.8436 11.5282 12.583L7.48915 9.31389C7.2486 9.7184 7.0586 10.1629 6.93033 10.6416C6.1801 13.4415 7.84168 16.3194 10.6416 17.0697C13.4415 17.8199 16.3194 16.1583 17.0697 13.3584C17.8199 10.5585 16.1583 7.68056 13.3584 6.93033Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

@@ -1,0 +1,139 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// The `record-circle` icon in every style.
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xNC4yNSAxMkMxNC4yNSAxMS4wMzM1IDE1LjAzMzUgMTAuMjUgMTYgMTAuMjVDMTYuOTY2NSAxMC4yNSAxNy43NSAxMS4wMzM1IDE3Ljc1IDEyQzE3Ljc1IDEyLjk2NjUgMTYuOTY2NSAxMy43NSAxNiAxMy43NUMxNS4wMzM1IDEzLjc1IDE0LjI1IDEyLjk2NjUgMTQuMjUgMTJaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNOCAxMy43NUM4Ljk2NjUgMTMuNzUgOS43NSAxMi45NjY1IDkuNzUgMTJDOS43NSAxMS4wMzM1IDguOTY2NSAxMC4yNSA4IDEwLjI1QzcuMDMzNSAxMC4yNSA2LjI1IDExLjAzMzUgNi4yNSAxMkM2LjI1IDEyLjk2NjUgNy4wMzM1IDEzLjc1IDggMTMuNzVaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMTIgMjJDMTcuNTIyOCAyMiAyMiAxNy41MjI4IDIyIDEyQzIyIDYuNDc3MTUgMTcuNTIyOCAyIDEyIDJDNi40NzcxNSAyIDIgNi40NzcxNSAyIDEyQzIgMTcuNTIyOCA2LjQ3NzE1IDIyIDEyIDIyWk0xMy4yNjA5IDEzLjc1QzEyLjkzNzUgMTMuMjQ0OSAxMi43NSAxMi42NDQzIDEyLjc1IDEyQzEyLjc1IDEwLjIwNTEgMTQuMjA1MSA4Ljc1IDE2IDguNzVDMTcuNzk0OSA4Ljc1IDE5LjI1IDEwLjIwNTEgMTkuMjUgMTJDMTkuMjUgMTMuNzk0OSAxNy43OTQ5IDE1LjI1IDE2IDE1LjI1SDhDNi4yMDUwNyAxNS4yNSA0Ljc1IDEzLjc5NDkgNC43NSAxMkM0Ljc1IDEwLjIwNTEgNi4yMDUwNyA4Ljc1IDggOC43NUM5Ljc5NDkzIDguNzUgMTEuMjUgMTAuMjA1MSAxMS4yNSAxMkMxMS4yNSAxMi42NDQzIDExLjA2MjUgMTMuMjQ0OSAxMC43MzkxIDEzLjc1SDEzLjI2MDlaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iYmxhY2siLz4KPC9zdmc+Cg==) Bold
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTEyIDIyQzE3LjUyMjggMjIgMjIgMTcuNTIyOCAyMiAxMkMyMiA2LjQ3NzE1IDE3LjUyMjggMiAxMiAyQzYuNDc3MTUgMiAyIDYuNDc3MTUgMiAxMkMyIDE3LjUyMjggNi40NzcxNSAyMiAxMiAyMloiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMi43NSAxMkMxMi43NSAxMi42NDQzIDEyLjkzNzUgMTMuMjQ0OSAxMy4yNjA5IDEzLjc1SDEwLjczOTFDMTEuMDYyNSAxMy4yNDQ5IDExLjI1IDEyLjY0NDMgMTEuMjUgMTJDMTEuMjUgMTAuMjA1MSA5Ljc5NDkzIDguNzUgOCA4Ljc1QzYuMjA1MDcgOC43NSA0Ljc1IDEwLjIwNTEgNC43NSAxMkM0Ljc1IDEzLjc5NDkgNi4yMDUwNyAxNS4yNSA4IDE1LjI1SDE2QzE3Ljc5NDkgMTUuMjUgMTkuMjUgMTMuNzk0OSAxOS4yNSAxMkMxOS4yNSAxMC4yMDUxIDE3Ljc5NDkgOC43NSAxNiA4Ljc1QzE0LjIwNTEgOC43NSAxMi43NSAxMC4yMDUxIDEyLjc1IDEyWk0xNC4yNSAxMkMxNC4yNSAxMS4wMzM1IDE1LjAzMzUgMTAuMjUgMTYgMTAuMjVDMTYuOTY2NSAxMC4yNSAxNy43NSAxMS4wMzM1IDE3Ljc1IDEyQzE3Ljc1IDEyLjk2NjUgMTYuOTY2NSAxMy43NSAxNiAxMy43NUMxNS4wMzM1IDEzLjc1IDE0LjI1IDEyLjk2NjUgMTQuMjUgMTJaTTkuNzUgMTJDOS43NSAxMi45NjY1IDguOTY2NSAxMy43NSA4IDEzLjc1QzcuMDMzNSAxMy43NSA2LjI1IDEyLjk2NjUgNi4yNSAxMkM2LjI1IDExLjAzMzUgNy4wMzM1IDEwLjI1IDggMTAuMjVDOC45NjY1IDEwLjI1IDkuNzUgMTEuMDMzNSA5Ljc1IDEyWiIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9ImJsYWNrIi8+Cjwvc3ZnPgo=) BoldDuotone
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xOC41MDAyIDExLjk5OTlDMTguNTAwMiAxMy4zODA3IDE3LjM4MSAxNC40OTk5IDE2LjAwMDIgMTQuNDk5OUMxNC42MTk1IDE0LjQ5OTkgMTMuNTAwMiAxMy4zODA3IDEzLjUwMDIgMTEuOTk5OUMxMy41MDAyIDEwLjYxOTIgMTQuNjE5NSA5LjQ5OTk0IDE2LjAwMDIgOS40OTk5NEMxNy4zODEgOS40OTk5NCAxOC41MDAyIDEwLjYxOTIgMTguNTAwMiAxMS45OTk5WiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMTAuNSAxMkMxMC41IDEzLjM4MDcgOS4zODA3MSAxNC41IDggMTQuNUM2LjYxOTI5IDE0LjUgNS41IDEzLjM4MDcgNS41IDEyQzUuNSAxMC42MTkzIDYuNjE5MjkgOS41IDggOS41QzkuMzgwNzEgOS41IDEwLjUgMTAuNjE5MyAxMC41IDEyWiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNOCAxNC41SDE2IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik03IDMuMzM3ODJDOC40NzA4NyAyLjQ4Njk3IDEwLjE3ODYgMiAxMiAyQzE3LjUyMjggMiAyMiA2LjQ3NzE1IDIyIDEyQzIyIDE3LjUyMjggMTcuNTIyOCAyMiAxMiAyMkM2LjQ3NzE1IDIyIDIgMTcuNTIyOCAyIDEyQzIgMTAuMTc4NiAyLjQ4Njk3IDguNDcwODcgMy4zMzc4MiA3IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+Cjwvc3ZnPgo=) Broken
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xOC41MDAyIDExLjk5OTlDMTguNTAwMiAxMy4zODA3IDE3LjM4MSAxNC40OTk5IDE2LjAwMDIgMTQuNDk5OUMxNC42MTk1IDE0LjQ5OTkgMTMuNTAwMiAxMy4zODA3IDEzLjUwMDIgMTEuOTk5OUMxMy41MDAyIDEwLjYxOTIgMTQuNjE5NSA5LjQ5OTk0IDE2LjAwMDIgOS40OTk5NEMxNy4zODEgOS40OTk5NCAxOC41MDAyIDEwLjYxOTIgMTguNTAwMiAxMS45OTk5WiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMjIgMTJDMjIgMTcuNTIyOCAxNy41MjI4IDIyIDEyIDIyQzYuNDc3MTUgMjIgMiAxNy41MjI4IDIgMTJDMiA2LjQ3NzE1IDYuNDc3MTUgMiAxMiAyQzE3LjUyMjggMiAyMiA2LjQ3NzE1IDIyIDEyWiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMTAuNSAxMkMxMC41IDEzLjM4MDcgOS4zODA3MSAxNC41IDggMTQuNUM2LjYxOTI5IDE0LjUgNS41IDEzLjM4MDcgNS41IDEyQzUuNSAxMC42MTkzIDYuNjE5MjkgOS41IDggOS41QzkuMzgwNzEgOS41IDEwLjUgMTAuNjE5MyAxMC41IDEyWiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNOCAxNC41SDE2IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+Cjwvc3ZnPgo=) Linear
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xOC41MDAyIDExLjk5OTlDMTguNTAwMiAxMy4zODA3IDE3LjM4MSAxNC40OTk5IDE2LjAwMDIgMTQuNDk5OUMxNC42MTk1IDE0LjQ5OTkgMTMuNTAwMiAxMy4zODA3IDEzLjUwMDIgMTEuOTk5OUMxMy41MDAyIDEwLjYxOTIgMTQuNjE5NSA5LjQ5OTk0IDE2LjAwMDIgOS40OTk5NEMxNy4zODEgOS40OTk5NCAxOC41MDAyIDEwLjYxOTIgMTguNTAwMiAxMS45OTk5WiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBvcGFjaXR5PSIwLjUiIGQ9Ik0yMiAxMkMyMiAxNy41MjI4IDE3LjUyMjggMjIgMTIgMjJDNi40NzcxNSAyMiAyIDE3LjUyMjggMiAxMkMyIDYuNDc3MTUgNi40NzcxNSAyIDEyIDJDMTcuNTIyOCAyIDIyIDYuNDc3MTUgMjIgMTJaIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMC41IDEyQzEwLjUgMTMuMzgwNyA5LjM4MDcxIDE0LjUgOCAxNC41QzYuNjE5MjkgMTQuNSA1LjUgMTMuMzgwNyA1LjUgMTJDNS41IDEwLjYxOTMgNi42MTkyOSA5LjUgOCA5LjVDOS4zODA3MSA5LjUgMTAuNSAxMC42MTkzIDEwLjUgMTJaIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik04IDE0LjVIMTYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==) LineDuotone
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMy4yNjA5IDEzLjc1QzEyLjkzNzUgMTMuMjQ0OSAxMi43NSAxMi42NDQzIDEyLjc1IDEyQzEyLjc1IDEwLjIwNTEgMTQuMjA1MSA4Ljc1IDE2IDguNzVDMTcuNzk0OSA4Ljc1IDE5LjI1IDEwLjIwNTEgMTkuMjUgMTJDMTkuMjUgMTMuNzk0OSAxNy43OTQ5IDE1LjI1IDE2IDE1LjI1SDhDNi4yMDUwNyAxNS4yNSA0Ljc1IDEzLjc5NDkgNC43NSAxMkM0Ljc1IDEwLjIwNTEgNi4yMDUwNyA4Ljc1IDggOC43NUM5Ljc5NDkzIDguNzUgMTEuMjUgMTAuMjA1MSAxMS4yNSAxMkMxMS4yNSAxMi42NDQzIDExLjA2MjUgMTMuMjQ0OSAxMC43MzkxIDEzLjc1SDEzLjI2MDlaTTE0LjI1IDEyQzE0LjI1IDExLjAzMzUgMTUuMDMzNSAxMC4yNSAxNiAxMC4yNUMxNi45NjY1IDEwLjI1IDE3Ljc1IDExLjAzMzUgMTcuNzUgMTJDMTcuNzUgMTIuOTY2NSAxNi45NjY1IDEzLjc1IDE2IDEzLjc1QzE1LjAzMzUgMTMuNzUgMTQuMjUgMTIuOTY2NSAxNC4yNSAxMlpNOCAxMy43NUM4Ljk2NjUgMTMuNzUgOS43NSAxMi45NjY1IDkuNzUgMTJDOS43NSAxMS4wMzM1IDguOTY2NSAxMC4yNSA4IDEwLjI1QzcuMDMzNSAxMC4yNSA2LjI1IDExLjAzMzUgNi4yNSAxMkM2LjI1IDEyLjk2NjUgNy4wMzM1IDEzLjc1IDggMTMuNzVaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTEyIDEuMjVDNi4wNjI5NCAxLjI1IDEuMjUgNi4wNjI5NCAxLjI1IDEyQzEuMjUgMTcuOTM3MSA2LjA2Mjk0IDIyLjc1IDEyIDIyLjc1QzE3LjkzNzEgMjIuNzUgMjIuNzUgMTcuOTM3MSAyMi43NSAxMkMyMi43NSA2LjA2Mjk0IDE3LjkzNzEgMS4yNSAxMiAxLjI1Wk0yLjc1IDEyQzIuNzUgNi44OTEzNyA2Ljg5MTM3IDIuNzUgMTIgMi43NUMxNy4xMDg2IDIuNzUgMjEuMjUgNi44OTEzNyAyMS4yNSAxMkMyMS4yNSAxNy4xMDg2IDE3LjEwODYgMjEuMjUgMTIgMjEuMjVDNi44OTEzNyAyMS4yNSAyLjc1IDE3LjEwODYgMi43NSAxMloiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K) Outline
+class RecordCircleIcon extends StatelessWidget {
+  /// Creates the `record-circle` icon.
+  ///
+  /// [style] wins, then [SizzleProvider], then [SizzleIconStyle.linear].
+  const RecordCircleIcon({
+    super.key,
+    this.style,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Style to draw. Falls back to [SizzleProvider] (unless [isolated]), then [SizzleIconStyle.linear].
+  final SizzleIconStyle? style;
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  static const bold = SizzleIconData(
+    name: 'record-circle',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M14.25 12C14.25 11.0335 15.0335 10.25 16 10.25C16.9665 10.25 17.75 11.0335 17.75 12C17.75 12.9665 16.9665 13.75 16 13.75C15.0335 13.75 14.25 12.9665 14.25 12Z" fill="currentColor"/>
+<path d="M8 13.75C8.9665 13.75 9.75 12.9665 9.75 12C9.75 11.0335 8.9665 10.25 8 10.25C7.0335 10.25 6.25 11.0335 6.25 12C6.25 12.9665 7.0335 13.75 8 13.75Z" fill="currentColor"/>
+<path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22ZM13.2609 13.75C12.9375 13.2449 12.75 12.6443 12.75 12C12.75 10.2051 14.2051 8.75 16 8.75C17.7949 8.75 19.25 10.2051 19.25 12C19.25 13.7949 17.7949 15.25 16 15.25H8C6.20507 15.25 4.75 13.7949 4.75 12C4.75 10.2051 6.20507 8.75 8 8.75C9.79493 8.75 11.25 10.2051 11.25 12C11.25 12.6443 11.0625 13.2449 10.7391 13.75H13.2609Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  static const boldDuotone = SizzleIconData(
+    name: 'record-circle',
+    style: SizzleIconStyle.boldDuotone,
+    body:
+        r'''<path d="M12.75 12C12.75 12.6443 12.9375 13.2449 13.2609 13.75H10.7391C11.0625 13.2449 11.25 12.6443 11.25 12C11.25 10.2051 9.79493 8.75 8 8.75C6.20507 8.75 4.75 10.2051 4.75 12C4.75 13.7949 6.20507 15.25 8 15.25H16C17.7949 15.25 19.25 13.7949 19.25 12C19.25 10.2051 17.7949 8.75 16 8.75C14.2051 8.75 12.75 10.2051 12.75 12ZM14.25 12C14.25 11.0335 15.0335 10.25 16 10.25C16.9665 10.25 17.75 11.0335 17.75 12C17.75 12.9665 16.9665 13.75 16 13.75C15.0335 13.75 14.25 12.9665 14.25 12ZM9.75 12C9.75 12.9665 8.9665 13.75 8 13.75C7.0335 13.75 6.25 12.9665 6.25 12C6.25 11.0335 7.0335 10.25 8 10.25C8.9665 10.25 9.75 11.0335 9.75 12Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" fill="currentColor"/>''',
+  );
+
+  static const broken = SizzleIconData(
+    name: 'record-circle',
+    style: SizzleIconStyle.broken,
+    body:
+        r'''<path d="M18.5002 11.9999C18.5002 13.3807 17.381 14.4999 16.0002 14.4999C14.6195 14.4999 13.5002 13.3807 13.5002 11.9999C13.5002 10.6192 14.6195 9.49994 16.0002 9.49994C17.381 9.49994 18.5002 10.6192 18.5002 11.9999Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M10.5 12C10.5 13.3807 9.38071 14.5 8 14.5C6.61929 14.5 5.5 13.3807 5.5 12C5.5 10.6193 6.61929 9.5 8 9.5C9.38071 9.5 10.5 10.6193 10.5 12Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M8 14.5H16" stroke-linecap="round" stroke="currentColor"/>
+<path d="M7 3.33782C8.47087 2.48697 10.1786 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 10.1786 2.48697 8.47087 3.33782 7" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  static const linear = SizzleIconData(
+    name: 'record-circle',
+    style: SizzleIconStyle.linear,
+    body:
+        r'''<path d="M18.5002 11.9999C18.5002 13.3807 17.381 14.4999 16.0002 14.4999C14.6195 14.4999 13.5002 13.3807 13.5002 11.9999C13.5002 10.6192 14.6195 9.49994 16.0002 9.49994C17.381 9.49994 18.5002 10.6192 18.5002 11.9999Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M10.5 12C10.5 13.3807 9.38071 14.5 8 14.5C6.61929 14.5 5.5 13.3807 5.5 12C5.5 10.6193 6.61929 9.5 8 9.5C9.38071 9.5 10.5 10.6193 10.5 12Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M8 14.5H16" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  static const lineDuotone = SizzleIconData(
+    name: 'record-circle',
+    style: SizzleIconStyle.lineDuotone,
+    body:
+        r'''<path d="M18.5002 11.9999C18.5002 13.3807 17.381 14.4999 16.0002 14.4999C14.6195 14.4999 13.5002 13.3807 13.5002 11.9999C13.5002 10.6192 14.6195 9.49994 16.0002 9.49994C17.381 9.49994 18.5002 10.6192 18.5002 11.9999Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M10.5 12C10.5 13.3807 9.38071 14.5 8 14.5C6.61929 14.5 5.5 13.3807 5.5 12C5.5 10.6193 6.61929 9.5 8 9.5C9.38071 9.5 10.5 10.6193 10.5 12Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M8 14.5H16" stroke-linecap="round" stroke="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  static const outline = SizzleIconData(
+    name: 'record-circle',
+    style: SizzleIconStyle.outline,
+    body:
+        r'''<path d="M13.2609 13.75C12.9375 13.2449 12.75 12.6443 12.75 12C12.75 10.2051 14.2051 8.75 16 8.75C17.7949 8.75 19.25 10.2051 19.25 12C19.25 13.7949 17.7949 15.25 16 15.25H8C6.20507 15.25 4.75 13.7949 4.75 12C4.75 10.2051 6.20507 8.75 8 8.75C9.79493 8.75 11.25 10.2051 11.25 12C11.25 12.6443 11.0625 13.2449 10.7391 13.75H13.2609ZM14.25 12C14.25 11.0335 15.0335 10.25 16 10.25C16.9665 10.25 17.75 11.0335 17.75 12C17.75 12.9665 16.9665 13.75 16 13.75C15.0335 13.75 14.25 12.9665 14.25 12ZM8 13.75C8.9665 13.75 9.75 12.9665 9.75 12C9.75 11.0335 8.9665 10.25 8 10.25C7.0335 10.25 6.25 11.0335 6.25 12C6.25 12.9665 7.0335 13.75 8 13.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+<path d="M12 1.25C6.06294 1.25 1.25 6.06294 1.25 12C1.25 17.9371 6.06294 22.75 12 22.75C17.9371 22.75 22.75 17.9371 22.75 12C22.75 6.06294 17.9371 1.25 12 1.25ZM2.75 12C2.75 6.89137 6.89137 2.75 12 2.75C17.1086 2.75 21.25 6.89137 21.25 12C21.25 17.1086 17.1086 21.25 12 21.25C6.89137 21.25 2.75 17.1086 2.75 12Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final SizzleIconStyle fallback = isolated
+        ? SizzleIconStyle.linear
+        : SizzleProvider.maybeOf(context)?.style ?? SizzleIconStyle.linear;
+    final SizzleIconData data = switch (style ?? fallback) {
+      SizzleIconStyle.bold => bold,
+      SizzleIconStyle.boldDuotone => boldDuotone,
+      SizzleIconStyle.broken => broken,
+      SizzleIconStyle.linear => linear,
+      SizzleIconStyle.lineDuotone => lineDuotone,
+      SizzleIconStyle.outline => outline,
+    };
+    return SizzleIcon(
+      data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

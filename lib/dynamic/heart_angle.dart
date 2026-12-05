@@ -1,0 +1,128 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// The `heart-angle` icon in every style.
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik04LjEwNjI3IDE4LjI0NjhDNS4yOTgxOSAxNi4wODMzIDIgMTMuNTQyMiAyIDkuMTM3MUMyIDQuMjc0MTYgNy41MDAxNiAwLjgyNTQ2NCAxMiA1LjUwMDYzTDE0IDcuNDk5MjhDMTQuMjkyOSA3Ljc5MjEyIDE0Ljc2NzggNy43OTIwMyAxNS4wNjA3IDcuNDk5MDhDMTUuMzUzNSA3LjIwNjE0IDE1LjM1MzQgNi43MzEyNyAxNS4wNjA1IDYuNDM4NDNMMTMuMTI4NSA0LjUwNzEyQzE3LjM2ODUgMS40MDMwOSAyMiA0LjY3NDY1IDIyIDkuMTM3MUMyMiAxMy41NDIyIDE4LjcwMTggMTYuMDgzMyAxNS44OTM3IDE4LjI0NjhDMTUuNjAxOSAxOC40NzE3IDE1LjMxNTMgMTguNjkyNSAxNS4wMzgzIDE4LjkxMDlDMTQgMTkuNzI5NCAxMyAyMC41IDEyIDIwLjVDMTEgMjAuNSAxMCAxOS43Mjk0IDguOTYxNzMgMTguOTEwOUM4LjY4NDcxIDE4LjY5MjUgOC4zOTgxNCAxOC40NzE3IDguMTA2MjcgMTguMjQ2OFoiIGZpbGw9ImJsYWNrIi8+Cjwvc3ZnPgo=) Bold
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTIgOS4xMzcxQzIgMTMuNTQyMiA1LjI5ODE5IDE2LjA4MzMgOC4xMDYyNyAxOC4yNDY4QzguMzk4MTQgMTguNDcxNyA4LjY4NDcxIDE4LjY5MjUgOC45NjE3MyAxOC45MTA5QzEwIDE5LjcyOTQgMTEgMjAuNSAxMiAyMC41VjUuNTAwNjNDNy41MDAxNiAwLjgyNTQ2NCAyIDQuMjc0MTYgMiA5LjEzNzFaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTE0IDcuNDk5MjhMMTIgNS41MDA2M1YyMC41QzEzIDIwLjUgMTQgMTkuNzI5NCAxNS4wMzgzIDE4LjkxMDlDMTUuMzE1MyAxOC42OTI1IDE1LjYwMTkgMTguNDcxNyAxNS44OTM3IDE4LjI0NjhDMTguNzAxOCAxNi4wODMzIDIyIDEzLjU0MjIgMjIgOS4xMzcxQzIyIDQuNjc0NjUgMTcuMzY4NSAxLjQwMzA5IDEzLjEyODUgNC41MDcxMkwxNS4wNjA1IDYuNDM4NDNDMTUuMzUzNCA2LjczMTI3IDE1LjM1MzUgNy4yMDYxNCAxNS4wNjA3IDcuNDk5MDhDMTQuNzY3OCA3Ljc5MjAzIDE0LjI5MjkgNy43OTIxMiAxNCA3LjQ5OTI4WiIgZmlsbD0iYmxhY2siLz4KPC9zdmc+Cg==) BoldDuotone
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xNCA3LjQ5OTkxTDEyIDUuNTAwNjNDNy41MDAxNiAwLjgyNTQ2NCAyIDQuMjc0MTYgMiA5LjEzNzFDMiAxMC42MzkgMi4zODMzOCAxMS45MjQyIDMgMTMuMDUxNk0xMiA1LjUwMDYzQzE2LjQ5OTggMC44MjU0NjQgMjIgNC4yNzQxNiAyMiA5LjEzNzFDMjIgMTQgMTcuOTgwNiAxNi41OTE0IDE1LjAzODMgMTguOTEwOUMxNCAxOS43Mjk0IDEzIDIwLjUgMTIgMjAuNUMxMSAyMC41IDEwIDE5LjcyOTQgOC45NjE3MyAxOC45MTA5QzguMTkyNDMgMTguMzA0NCA3LjM0OTQ5IDE3LjY3OTQgNi41MjQwMSAxNyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8L3N2Zz4K) Broken
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMiA1LjUwMDYzQzcuNTAwMTYgMC44MjU0NjQgMiA0LjI3NDE2IDIgOS4xMzcxQzIgMTQgNi4wMTk0MyAxNi41OTE0IDguOTYxNzMgMTguOTEwOUMxMCAxOS43Mjk0IDExIDIwLjUgMTIgMjAuNUMxMyAyMC41IDE0IDE5LjcyOTQgMTUuMDM4MyAxOC45MTA5QzE3Ljk4MDYgMTYuNTkxNCAyMiAxNCAyMiA5LjEzNzFDMjIgNC4yNzQxNiAxNi40OTk4IDAuODI1NDY0IDEyIDUuNTAwNjNaTTEyIDUuNTAwNjNMMTQgNy40OTk5MSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8L3N2Zz4K) Linear
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTEyIDUuNTAwOThMMTQgNy41MDA0IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik04Ljk2MTczIDE4LjkxMDlDNi4wMTk0MyAxNi41OTE0IDIgMTQgMiA5LjEzNzFDMiA0LjI3NDE2IDcuNTAwMTYgMC44MjU0NjQgMTIgNS41MDA2M0MxNi40OTk4IDAuODI1NDY0IDIyIDQuMjc0MTYgMjIgOS4xMzcxQzIyIDE0IDE3Ljk4MDYgMTYuNTkxNCAxNS4wMzgzIDE4LjkxMDlDMTQgMTkuNzI5NCAxMyAyMC41IDEyIDIwLjVDMTEgMjAuNSAxMCAxOS43Mjk0IDguOTYxNzMgMTguOTEwOVoiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==) LineDuotone
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik01LjYyNDM2IDQuNDI0MkMzLjk2NTM3IDUuMTgyNTIgMi43NSA2Ljk4NjIzIDIuNzUgOS4xMzcxQzIuNzUgMTEuMzM0NSAzLjY0OTIyIDEzLjAyODIgNC45MzgyOSAxNC40Nzk4QzYuMDAwNzIgMTUuNjc2MSA3LjI4Njg0IDE2LjY2NzYgOC41NDExMyAxNy42MzQ2QzguODM5MDQgMTcuODY0MyA5LjEzNTE1IDE4LjA5MjYgOS40MjYwNSAxOC4zMjE5QzkuOTUyMDggMTguNzM2NiAxMC40MjEzIDE5LjEwMDUgMTAuODczNiAxOS4zNjQ4QzExLjMyNjEgMTkuNjI5MyAxMS42OTA0IDE5Ljc1IDEyIDE5Ljc1QzEyLjMwOTYgMTkuNzUgMTIuNjczOSAxOS42MjkzIDEzLjEyNjQgMTkuMzY0OEMxMy41Nzg3IDE5LjEwMDUgMTQuMDQ3OSAxOC43MzY2IDE0LjU3NCAxOC4zMjE5QzE0Ljg2NDkgMTguMDkyNiAxNS4xNjEgMTcuODY0MyAxNS40NTg5IDE3LjYzNDZDMTYuNzEzMiAxNi42Njc2IDE3Ljk5OTMgMTUuNjc2MSAxOS4wNjE3IDE0LjQ3OThDMjAuMzUwOCAxMy4wMjgyIDIxLjI1IDExLjMzNDUgMjEuMjUgOS4xMzcxQzIxLjI1IDYuOTg2MjMgMjAuMDM0NiA1LjE4MjUyIDE4LjM3NTYgNC40MjQyQzE2LjkwMjMgMy43NTA3NCAxNC45NjYyIDMuODU1OTQgMTMuMDcyNSA1LjUxMjI3TDE0LjUzMDIgNi45Njk0OUMxNC44MjMyIDcuMjYyMzMgMTQuODIzMyA3LjczNzIgMTQuNTMwNCA4LjAzMDE1QzE0LjIzNzYgOC4zMjMwOSAxMy43NjI3IDguMzIzMTggMTMuNDY5OCA4LjAzMDM0TDExLjQ2OTggNi4wMzEwNkwxMS40NTk2IDYuMDIwNzRDOS40MDE2NiAzLjg4MjU4IDcuMjM2MDcgMy42ODc0OCA1LjYyNDM2IDQuNDI0MlpNMTIgNC40NTg4MkM5LjY4Nzk1IDIuMzkwMjQgNy4wOTg5NiAyLjEwMDg3IDUuMDAwNzYgMy4wNTk5NkMyLjc4NDcxIDQuMDcyOTMgMS4yNSA2LjQyNTAzIDEuMjUgOS4xMzcxQzEuMjUgMTEuODAyNiAyLjM2MDUgMTMuODM2MSAzLjgxNjcyIDE1LjQ3NThDNC45ODI4NyAxNi43ODg5IDYuNDEwMjIgMTcuODg4IDcuNjcwODMgMTguODU4NkM3Ljk1NjU5IDE5LjA3ODYgOC4yMzM3OCAxOS4yOTIgOC40OTc0MiAxOS40OTk5QzkuMDA5NjUgMTkuOTAzNyA5LjU1OTU0IDIwLjMzNDMgMTAuMTE2OCAyMC42NTk5QzEwLjY3MzkgMjAuOTg1NCAxMS4zMDk2IDIxLjI1IDEyIDIxLjI1QzEyLjY5MDQgMjEuMjUgMTMuMzI2MSAyMC45ODU0IDEzLjg4MzIgMjAuNjU5OUMxNC40NDA1IDIwLjMzNDMgMTQuOTkwMyAxOS45MDM3IDE1LjUwMjYgMTkuNDk5OUMxNS43NjYyIDE5LjI5MiAxNi4wNDM0IDE5LjA3ODYgMTYuMzI5MiAxOC44NTg2QzE3LjU4OTggMTcuODg4IDE5LjAxNzEgMTYuNzg4OSAyMC4xODMzIDE1LjQ3NThDMjEuNjM5NSAxMy44MzYxIDIyLjc1IDExLjgwMjYgMjIuNzUgOS4xMzcxQzIyLjc1IDYuNDI1MDMgMjEuMjE1MyA0LjA3MjkzIDE4Ljk5OTIgMy4wNTk5NkMxNi45MDEgMi4xMDA4NyAxNC4zMTIxIDIuMzkwMjQgMTIgNC40NTg4MloiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K) Outline
+class HeartAngleIcon extends StatelessWidget {
+  /// Creates the `heart-angle` icon.
+  ///
+  /// [style] wins, then [SizzleProvider], then [SizzleIconStyle.linear].
+  const HeartAngleIcon({
+    super.key,
+    this.style,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Style to draw. Falls back to [SizzleProvider] (unless [isolated]), then [SizzleIconStyle.linear].
+  final SizzleIconStyle? style;
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  static const bold = SizzleIconData(
+    name: 'heart-angle',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M8.10627 18.2468C5.29819 16.0833 2 13.5422 2 9.1371C2 4.27416 7.50016 0.825464 12 5.50063L14 7.49928C14.2929 7.79212 14.7678 7.79203 15.0607 7.49908C15.3535 7.20614 15.3534 6.73127 15.0605 6.43843L13.1285 4.50712C17.3685 1.40309 22 4.67465 22 9.1371C22 13.5422 18.7018 16.0833 15.8937 18.2468C15.6019 18.4717 15.3153 18.6925 15.0383 18.9109C14 19.7294 13 20.5 12 20.5C11 20.5 10 19.7294 8.96173 18.9109C8.68471 18.6925 8.39814 18.4717 8.10627 18.2468Z" fill="currentColor"/>''',
+  );
+
+  static const boldDuotone = SizzleIconData(
+    name: 'heart-angle',
+    style: SizzleIconStyle.boldDuotone,
+    body:
+        r'''<path d="M14 7.49928L12 5.50063V20.5C13 20.5 14 19.7294 15.0383 18.9109C15.3153 18.6925 15.6019 18.4717 15.8937 18.2468C18.7018 16.0833 22 13.5422 22 9.1371C22 4.67465 17.3685 1.40309 13.1285 4.50712L15.0605 6.43843C15.3534 6.73127 15.3535 7.20614 15.0607 7.49908C14.7678 7.79203 14.2929 7.79212 14 7.49928Z" fill="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M2 9.1371C2 13.5422 5.29819 16.0833 8.10627 18.2468C8.39814 18.4717 8.68471 18.6925 8.96173 18.9109C10 19.7294 11 20.5 12 20.5V5.50063C7.50016 0.825464 2 4.27416 2 9.1371Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  static const broken = SizzleIconData(
+    name: 'heart-angle',
+    style: SizzleIconStyle.broken,
+    body:
+        r'''<path d="M14 7.49991L12 5.50063C7.50016 0.825464 2 4.27416 2 9.1371C2 10.639 2.38338 11.9242 3 13.0516M12 5.50063C16.4998 0.825464 22 4.27416 22 9.1371C22 14 17.9806 16.5914 15.0383 18.9109C14 19.7294 13 20.5 12 20.5C11 20.5 10 19.7294 8.96173 18.9109C8.19243 18.3044 7.34949 17.6794 6.52401 17" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+  );
+
+  static const linear = SizzleIconData(
+    name: 'heart-angle',
+    style: SizzleIconStyle.linear,
+    body:
+        r'''<path d="M12 5.50063C7.50016 0.825464 2 4.27416 2 9.1371C2 14 6.01943 16.5914 8.96173 18.9109C10 19.7294 11 20.5 12 20.5C13 20.5 14 19.7294 15.0383 18.9109C17.9806 16.5914 22 14 22 9.1371C22 4.27416 16.4998 0.825464 12 5.50063ZM12 5.50063L14 7.49991" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+  );
+
+  static const lineDuotone = SizzleIconData(
+    name: 'heart-angle',
+    style: SizzleIconStyle.lineDuotone,
+    body:
+        r'''<path d="M8.96173 18.9109C6.01943 16.5914 2 14 2 9.1371C2 4.27416 7.50016 0.825464 12 5.50063C16.4998 0.825464 22 4.27416 22 9.1371C22 14 17.9806 16.5914 15.0383 18.9109C14 19.7294 13 20.5 12 20.5C11 20.5 10 19.7294 8.96173 18.9109Z" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M12 5.50098L14 7.5004" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+  );
+
+  static const outline = SizzleIconData(
+    name: 'heart-angle',
+    style: SizzleIconStyle.outline,
+    body:
+        r'''<path d="M5.62436 4.4242C3.96537 5.18252 2.75 6.98623 2.75 9.1371C2.75 11.3345 3.64922 13.0282 4.93829 14.4798C6.00072 15.6761 7.28684 16.6676 8.54113 17.6346C8.83904 17.8643 9.13515 18.0926 9.42605 18.3219C9.95208 18.7366 10.4213 19.1005 10.8736 19.3648C11.3261 19.6293 11.6904 19.75 12 19.75C12.3096 19.75 12.6739 19.6293 13.1264 19.3648C13.5787 19.1005 14.0479 18.7366 14.574 18.3219C14.8649 18.0926 15.161 17.8643 15.4589 17.6346C16.7132 16.6676 17.9993 15.6761 19.0617 14.4798C20.3508 13.0282 21.25 11.3345 21.25 9.1371C21.25 6.98623 20.0346 5.18252 18.3756 4.4242C16.9023 3.75074 14.9662 3.85594 13.0725 5.51227L14.5302 6.96949C14.8232 7.26233 14.8233 7.7372 14.5304 8.03015C14.2376 8.32309 13.7627 8.32318 13.4698 8.03034L11.4698 6.03106L11.4596 6.02074C9.40166 3.88258 7.23607 3.68748 5.62436 4.4242ZM12 4.45882C9.68795 2.39024 7.09896 2.10087 5.00076 3.05996C2.78471 4.07293 1.25 6.42503 1.25 9.1371C1.25 11.8026 2.3605 13.8361 3.81672 15.4758C4.98287 16.7889 6.41022 17.888 7.67083 18.8586C7.95659 19.0786 8.23378 19.292 8.49742 19.4999C9.00965 19.9037 9.55954 20.3343 10.1168 20.6599C10.6739 20.9854 11.3096 21.25 12 21.25C12.6904 21.25 13.3261 20.9854 13.8832 20.6599C14.4405 20.3343 14.9903 19.9037 15.5026 19.4999C15.7662 19.292 16.0434 19.0786 16.3292 18.8586C17.5898 17.888 19.0171 16.7889 20.1833 15.4758C21.6395 13.8361 22.75 11.8026 22.75 9.1371C22.75 6.42503 21.2153 4.07293 18.9992 3.05996C16.901 2.10087 14.3121 2.39024 12 4.45882Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final SizzleIconStyle fallback = isolated
+        ? SizzleIconStyle.linear
+        : SizzleProvider.maybeOf(context)?.style ?? SizzleIconStyle.linear;
+    final SizzleIconData data = switch (style ?? fallback) {
+      SizzleIconStyle.bold => bold,
+      SizzleIconStyle.boldDuotone => boldDuotone,
+      SizzleIconStyle.broken => broken,
+      SizzleIconStyle.linear => linear,
+      SizzleIconStyle.lineDuotone => lineDuotone,
+      SizzleIconStyle.outline => outline,
+    };
+    return SizzleIcon(
+      data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

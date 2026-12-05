@@ -1,0 +1,73 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTYuOTE3OTcgMTcuMjk3M0M0LjUxNzk3IDE2LjA5NzMgMy40MTc5NyAxMy44OTczIDMuNDE3OTcgMTEuNDk3M0MzLjQxNzk3IDcuNDk3MjkgNy4xMTc5NyA0Ljg5NzI5IDExLjcxOCA0Ljg5NzI5QzEzLjExOCA0Ljg5NzI5IDE0LjMxOCA1LjA5NzI5IDE1LjMxOCA1LjQ5NzI5QzE2LjAxOCAzLjQ5NzI5IDE3LjcxOCAyLjY5NzI5IDE4LjUxOCAzLjI5NzI5QzE5LjIxOCAzLjc5NzI5IDE4LjkxOCA1Ljg5NzI5IDE4LjUxOCA3LjI5NzI5QzE5LjUxOCA4LjE5NzI5IDIwLjAxOCA5LjE5NzI5IDIwLjIxOCAxMC4yOTczQzIxLjMxOCAxMC4zOTczIDIxLjkxOCAxMS4xOTczIDIxLjkxOCAxMi40OTczQzIxLjkxOCAxMy43OTczIDIxLjIxOCAxNC41OTczIDIwLjAxOCAxNC42OTczQzE5LjUxOCAxNS44OTczIDE4LjYxOCAxNi43OTczIDE3LjMxOCAxNy4zOTczQzE3LjMxOCAxOS42OTczIDE3LjExOCAyMC44OTczIDE1LjYxOCAyMC44OTczQzE0LjIxOCAyMC44OTczIDEzLjkxOCAxOS42OTczIDEzLjkxOCAxOC4wOTczQzEyLjUxOCAxOC4yOTczIDExLjExOCAxOC4yOTczIDkuNzE3OTcgMTguMDk3M0M5LjcxNzk3IDE5LjY5NzMgOS40MTc5NyAyMC44OTczIDguMDE3OTcgMjAuODk3M0M2LjYxNzk3IDIwLjg5NzMgNi41MTc5NyAxOS42OTczIDYuOTE3OTcgMTcuMjk3M1oiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMi40MTIxNSA4LjQ3NTQyQzIuNzY2NDMgOC4zNzQyIDMuMTkyMzcgOC40MDQwNiAzLjUxODYgOC43MDU4OUMzLjY5OTIxIDguODczMTIgMy43OTY4NSA5LjA3NzYyIDMuODQwODYgOS4yNzgxNkMzLjY4NjE4IDkuNjYyMjEgMy41NzExNSAxMC4wNjY3IDMuNTAxMDIgMTAuNDkxQzMuNDg2NjYgMTAuNTA3NSAzLjQ3MzE4IDEwLjUyNDkgMy40NTgwNSAxMC41NDA5QzMuNDY5MiAxMC41NDI4IDMuNDgwODQgMTAuNTQ1IDMuNDkyMjMgMTAuNTQ3N0MzLjQ0NDU3IDEwLjg1NDQgMy40MTgwMyAxMS4xNzA5IDMuNDE4MDEgMTEuNDk2OUMzLjQxODAxIDExLjY4MDcgMy40MjY1IDExLjg2MzYgMy40Mzk0OSAxMi4wNDQ4QzMuNDAwMDEgMTIuMDQ1OCAzLjM1OTc4IDEyLjA0NTMgMy4zMTkzOCAxMi4wMzk5QzIuMjg5ODMgMTEuOTAyNSAxLjYwMzYyIDExLjI1MzMgMS4zOTQ1NyAxMC40ODAzQzEuMTk3ODUgOS43NTE3NCAxLjQ0ODg5IDguNzk2MDcgMi4zODA5IDguNDg1MTlMMi40MTIxNSA4LjQ3NTQyWiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTE2LjkxOCA5LjY0NzNDMTcuMzg3MyA5LjY0NzQyIDE3Ljc2ODYgMTAuMDI4NiAxNy43Njg2IDEwLjQ5NzlDMTcuNzY4MyAxMC45NjY5IDE3LjM4NzEgMTEuMzQ3NCAxNi45MTggMTEuMzQ3NUMxNi40NDkgMTEuMzQ3MyAxNi4wNjg3IDEwLjk2NjkgMTYuMDY4NCAxMC40OTc5QzE2LjA2ODQgMTAuMDI4NiAxNi40NDg4IDkuNjQ3NTEgMTYuOTE4IDkuNjQ3M1oiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik05LjMxMzUyIDcuMzc2NzlDMTAuODQ4MSA2LjkzODQgMTIuNTkxNCA2LjkzODM0IDE0LjEyNiA3LjM3Njc5QzE0LjUyMzYgNy40OTA5OCAxNC43NTQzIDcuOTA1NjUgMTQuNjQwNyA4LjMwMzU1QzE0LjUyNjggOC43MDEyOCAxNC4xMTE4IDguOTMyMjYgMTMuNzEzOSA4LjgxOTE3QzEyLjQ0ODcgOC40NTc2OCAxMC45OTA5IDguNDU3NzMgOS43MjU2MyA4LjgxOTE3QzkuMzI3NTcgOC45MzI4NiA4LjkxMjkgOC43MDE0MyA4Ljc5ODg3IDguMzAzNTVDOC42ODUxMiA3LjkwNTMxIDguOTE1MzEgNy40OTA2MSA5LjMxMzUyIDcuMzc2NzlaIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K)
+class PiggyBankBoldDuotoneIcon extends StatelessWidget {
+  /// Creates the `piggy-bank` icon in the boldDuotone style.
+  const PiggyBankBoldDuotoneIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'piggy-bank',
+    style: SizzleIconStyle.boldDuotone,
+    body:
+        r'''<path d="M2.41215 8.47542C2.76643 8.3742 3.19237 8.40406 3.5186 8.70589C3.69921 8.87312 3.79685 9.07762 3.84086 9.27816C3.68618 9.66221 3.57115 10.0667 3.50102 10.491C3.48666 10.5075 3.47318 10.5249 3.45805 10.5409C3.4692 10.5428 3.48084 10.545 3.49223 10.5477C3.44457 10.8544 3.41803 11.1709 3.41801 11.4969C3.41801 11.6807 3.4265 11.8636 3.43949 12.0448C3.40001 12.0458 3.35978 12.0453 3.31938 12.0399C2.28983 11.9025 1.60362 11.2533 1.39457 10.4803C1.19785 9.75174 1.44889 8.79607 2.3809 8.48519L2.41215 8.47542Z" fill="currentColor"/>
+<path d="M16.918 9.6473C17.3873 9.64742 17.7686 10.0286 17.7686 10.4979C17.7683 10.9669 17.3871 11.3474 16.918 11.3475C16.449 11.3473 16.0687 10.9669 16.0684 10.4979C16.0684 10.0286 16.4488 9.64751 16.918 9.6473Z" fill="currentColor"/>
+<path d="M9.31352 7.37679C10.8481 6.9384 12.5914 6.93834 14.126 7.37679C14.5236 7.49098 14.7543 7.90565 14.6407 8.30355C14.5268 8.70128 14.1118 8.93226 13.7139 8.81917C12.4487 8.45768 10.9909 8.45773 9.72563 8.81917C9.32757 8.93286 8.9129 8.70143 8.79887 8.30355C8.68512 7.90531 8.91531 7.49061 9.31352 7.37679Z" fill="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M6.91797 17.2973C4.51797 16.0973 3.41797 13.8973 3.41797 11.4973C3.41797 7.49729 7.11797 4.89729 11.718 4.89729C13.118 4.89729 14.318 5.09729 15.318 5.49729C16.018 3.49729 17.718 2.69729 18.518 3.29729C19.218 3.79729 18.918 5.89729 18.518 7.29729C19.518 8.19729 20.018 9.19729 20.218 10.2973C21.318 10.3973 21.918 11.1973 21.918 12.4973C21.918 13.7973 21.218 14.5973 20.018 14.6973C19.518 15.8973 18.618 16.7973 17.318 17.3973C17.318 19.6973 17.118 20.8973 15.618 20.8973C14.218 20.8973 13.918 19.6973 13.918 18.0973C12.518 18.2973 11.118 18.2973 9.71797 18.0973C9.71797 19.6973 9.41797 20.8973 8.01797 20.8973C6.61797 20.8973 6.51797 19.6973 6.91797 17.2973Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

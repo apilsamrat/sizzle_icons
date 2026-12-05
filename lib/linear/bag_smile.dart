@@ -1,0 +1,71 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik05LjE3MDkgMTUuNUM5LjU4MjczIDE2LjY2NTIgMTAuNjk0IDE3LjUgMTIuMDAwMiAxNy41QzEzLjMwNjQgMTcuNSAxNC40MTc3IDE2LjY2NTIgMTQuODI5NSAxNS41IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMS4xNDgxIDIxLjVIMTIuODUxQzE2Ljc4MzQgMjEuNSAxOC43NDk2IDIxLjUgMTkuOTE1MiAyMC4zNjE2QzIwLjEyNjIgMjAuMTU1NSAyMC4zMTM4IDE5LjkyNjcgMjAuNDc0NSAxOS42NzkzQzIxLjM2MjIgMTguMzEzMSAyMC45NzY2IDE2LjM4NTEgMjAuMjA1NCAxMi41MjkxQzE5LjY2ODIgOS44NDMyOSAxOS4zOTk2IDguNTAwMzYgMTguNTEyMiA3LjYzNTQzQzE4LjM0ODIgNy40NzU1NyAxOC4xNzA3IDcuMzMwMSAxNy45ODE4IDcuMjAwNjFDMTYuOTU5NiA2LjUgMTUuNTkwMSA2LjUgMTIuODUxIDYuNUgxMS4xNDgxQzguNDA5MDcgNi41IDcuMDM5NTYgNi41IDYuMDE3MzcgNy4yMDA2MUM1LjgyODQ1IDcuMzMwMSA1LjY1MSA3LjQ3NTU3IDUuNDg2OTcgNy42MzU0M0M0LjU5OTUgOC41MDAzNiA0LjMzMDkyIDkuODQzMjkgMy43OTM3NSAxMi41MjkxQzMuMDIyNTUgMTYuMzg1MSAyLjYzNjk1IDE4LjMxMzEgMy41MjQ2MSAxOS42NzkzQzMuNjg1MzQgMTkuOTI2NyAzLjg3MjkzIDIwLjE1NTUgNC4wODM5OCAyMC4zNjE2QzUuMjQ5NTUgMjEuNSA3LjIxNTc0IDIxLjUgMTEuMTQ4MSAyMS41WiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNOSA2LjUxOTczVjUuNUM5IDMuODQzMTUgMTAuMzQzMSAyLjUgMTIgMi41QzEzLjY1NjkgMi41IDE1IDMuODQzMTUgMTUgNS41VjYuNTE5NzMiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==)
+class BagSmileLinearIcon extends StatelessWidget {
+  /// Creates the `bag-smile` icon in the linear style.
+  const BagSmileLinearIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'bag-smile',
+    style: SizzleIconStyle.linear,
+    body:
+        r'''<path d="M9.1709 15.5C9.58273 16.6652 10.694 17.5 12.0002 17.5C13.3064 17.5 14.4177 16.6652 14.8295 15.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M11.1481 21.5H12.851C16.7834 21.5 18.7496 21.5 19.9152 20.3616C20.1262 20.1555 20.3138 19.9267 20.4745 19.6793C21.3622 18.3131 20.9766 16.3851 20.2054 12.5291C19.6682 9.84329 19.3996 8.50036 18.5122 7.63543C18.3482 7.47557 18.1707 7.3301 17.9818 7.20061C16.9596 6.5 15.5901 6.5 12.851 6.5H11.1481C8.40907 6.5 7.03956 6.5 6.01737 7.20061C5.82845 7.3301 5.651 7.47557 5.48697 7.63543C4.5995 8.50036 4.33092 9.84329 3.79375 12.5291C3.02255 16.3851 2.63695 18.3131 3.52461 19.6793C3.68534 19.9267 3.87293 20.1555 4.08398 20.3616C5.24955 21.5 7.21574 21.5 11.1481 21.5Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M9 6.51973V5.5C9 3.84315 10.3431 2.5 12 2.5C13.6569 2.5 15 3.84315 15 5.5V6.51973" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

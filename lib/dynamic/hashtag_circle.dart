@@ -1,0 +1,141 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// The `hashtag-circle` icon in every style.
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xNC4wOTIgMTAuNzVMMTMuMzQyIDEzLjI1SDkuOTA4MDJMMTAuNjU4IDEwLjc1SDE0LjA5MloiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMiAyQzYuNDc3MTUgMiAyIDYuNDc3MTUgMiAxMkMyIDE3LjUyMjggNi40NzcxNSAyMiAxMiAyMkMxNy41MjI4IDIyIDIyIDE3LjUyMjggMjIgMTJDMjIgNi40NzcxNSAxNy41MjI4IDIgMTIgMlpNMTEuMjE1NSA2LjI4MTY0QzExLjYxMjMgNi40MDA2NyAxMS44Mzc0IDYuODE4NzggMTEuNzE4NCA3LjIxNTUzTDExLjEwOCA5LjI1MDAxSDE0LjU0MkwxNS4yODE2IDYuNzg0NUMxNS40MDA3IDYuMzg3NzYgMTUuODE4OCA2LjE2MjYyIDE2LjIxNTUgNi4yODE2NEMxNi42MTIzIDYuNDAwNjcgMTYuODM3NCA2LjgxODc4IDE2LjcxODQgNy4yMTU1M0wxNi4xMDggOS4yNTAwMUgxOEMxOC40MTQyIDkuMjUwMDEgMTguNzUgOS41ODU4IDE4Ljc1IDEwQzE4Ljc1IDEwLjQxNDIgMTguNDE0MiAxMC43NSAxOCAxMC43NUgxNS42NThMMTQuOTA4IDEzLjI1SDE3QzE3LjQxNDIgMTMuMjUgMTcuNzUgMTMuNTg1OCAxNy43NSAxNEMxNy43NSAxNC40MTQyIDE3LjQxNDIgMTQuNzUgMTcgMTQuNzVIMTQuNDU4TDEzLjcxODQgMTcuMjE1NUMxMy41OTkzIDE3LjYxMjMgMTMuMTgxMiAxNy44Mzc0IDEyLjc4NDUgMTcuNzE4NEMxMi4zODc3IDE3LjU5OTQgMTIuMTYyNiAxNy4xODEyIDEyLjI4MTYgMTYuNzg0NUwxMi44OTIgMTQuNzVIOS40NTgwMkw4LjcxODM3IDE3LjIxNTVDOC41OTkzNSAxNy42MTIzIDguMTgxMjMgMTcuODM3NCA3Ljc4NDQ5IDE3LjcxODRDNy4zODc3NCAxNy41OTk0IDcuMTYyNjEgMTcuMTgxMiA3LjI4MTYzIDE2Ljc4NDVMNy44OTE5OCAxNC43NUg2QzUuNTg1NzkgMTQuNzUgNS4yNSAxNC40MTQyIDUuMjUgMTRDNS4yNSAxMy41ODU4IDUuNTg1NzkgMTMuMjUgNiAxMy4yNUg4LjM0MTk4TDkuMDkxOTggMTAuNzVIN0M2LjU4NTc5IDEwLjc1IDYuMjUgMTAuNDE0MiA2LjI1IDEwQzYuMjUgOS41ODU4IDYuNTg1NzkgOS4yNTAwMSA3IDkuMjUwMDFIOS41NDE5OEwxMC4yODE2IDYuNzg0NUMxMC40MDA3IDYuMzg3NzYgMTAuODE4OCA2LjE2MjYyIDExLjIxNTUgNi4yODE2NFoiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K) Bold
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTIgMTJDMiA2LjQ3NzE1IDYuNDc3MTUgMiAxMiAyQzE3LjUyMjggMiAyMiA2LjQ3NzE1IDIyIDEyQzIyIDE3LjUyMjggMTcuNTIyOCAyMiAxMiAyMkM2LjQ3NzE1IDIyIDIgMTcuNTIyOCAyIDEyWiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTExLjcxODQgNy4yMTU1MkMxMS44Mzc0IDYuODE4NzggMTEuNjEyMyA2LjQwMDY3IDExLjIxNTUgNi4yODE2NEMxMC44MTg4IDYuMTYyNjIgMTAuNDAwNyA2LjM4Nzc2IDEwLjI4MTYgNi43ODQ1TDkuNTQxOTggOS4yNTAwMUg3QzYuNTg1NzkgOS4yNTAwMSA2LjI1IDkuNTg1OCA2LjI1IDEwQzYuMjUgMTAuNDE0MiA2LjU4NTc5IDEwLjc1IDcgMTAuNzVIOS4wOTE5OEw4LjM0MTk4IDEzLjI1SDZDNS41ODU3OSAxMy4yNSA1LjI1IDEzLjU4NTggNS4yNSAxNEM1LjI1IDE0LjQxNDIgNS41ODU3OSAxNC43NSA2IDE0Ljc1SDcuODkxOThMNy4yODE2MyAxNi43ODQ1QzcuMTYyNjEgMTcuMTgxMiA3LjM4Nzc0IDE3LjU5OTQgNy43ODQ0OSAxNy43MTg0QzguMTgxMjMgMTcuODM3NCA4LjU5OTM1IDE3LjYxMjMgOC43MTgzNyAxNy4yMTU1TDkuNDU4MDIgMTQuNzVIMTIuODkyTDEyLjI4MTYgMTYuNzg0NUMxMi4xNjI2IDE3LjE4MTIgMTIuMzg3NyAxNy41OTk0IDEyLjc4NDUgMTcuNzE4NEMxMy4xODEyIDE3LjgzNzQgMTMuNTk5MyAxNy42MTIzIDEzLjcxODQgMTcuMjE1NUwxNC40NTggMTQuNzVIMTdDMTcuNDE0MiAxNC43NSAxNy43NSAxNC40MTQyIDE3Ljc1IDE0QzE3Ljc1IDEzLjU4NTggMTcuNDE0MiAxMy4yNSAxNyAxMy4yNUgxNC45MDhMMTUuNjU4IDEwLjc1SDE4QzE4LjQxNDIgMTAuNzUgMTguNzUgMTAuNDE0MiAxOC43NSAxMEMxOC43NSA5LjU4NTggMTguNDE0MiA5LjI1MDAxIDE4IDkuMjUwMDFIMTYuMTA4TDE2LjcxODQgNy4yMTU1MkMxNi44Mzc0IDYuODE4NzggMTYuNjEyMyA2LjQwMDY3IDE2LjIxNTUgNi4yODE2NEMxNS44MTg4IDYuMTYyNjIgMTUuNDAwNyA2LjM4Nzc2IDE1LjI4MTYgNi43ODQ1TDE0LjU0MiA5LjI1MDAxSDExLjEwOEwxMS43MTg0IDcuMjE1NTJaTTE0LjA5MiAxMC43NUwxMy4zNDIgMTMuMjVIOS45MDgwMkwxMC42NTggMTAuNzVIMTQuMDkyWiIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGZpbGw9ImJsYWNrIi8+Cjwvc3ZnPgo=) BoldDuotone
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMSA3TDggMTciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE2IDdMMTMgMTciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE4IDEwSDciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE3IDE0SDYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTcgMy4zMzc4MkM4LjQ3MDg3IDIuNDg2OTcgMTAuMTc4NiAyIDEyIDJDMTcuNTIyOCAyIDIyIDYuNDc3MTUgMjIgMTJDMjIgMTcuNTIyOCAxNy41MjI4IDIyIDEyIDIyQzYuNDc3MTUgMjIgMiAxNy41MjI4IDIgMTJDMiAxMC4xNzg2IDIuNDg2OTcgOC40NzA4NyAzLjMzNzgyIDciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==) Broken
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMSA3TDggMTciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE2IDdMMTMgMTciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE4IDEwSDciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE3IDE0SDYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTEyIDIyQzYuNDc3MTUgMjIgMiAxNy41MjI4IDIgMTJDMiA2LjQ3NzE1IDYuNDc3MTUgMiAxMiAyQzE3LjUyMjggMiAyMiA2LjQ3NzE1IDIyIDEyQzIyIDE3LjUyMjggMTcuNTIyOCAyMiAxMiAyMloiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==) Linear
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMSA3TDggMTciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE2IDdMMTMgMTciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE4IDEwSDciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE3IDE0SDYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggb3BhY2l0eT0iMC41IiBkPSJNMTIgMjJDNi40NzcxNSAyMiAyIDE3LjUyMjggMiAxMkMyIDYuNDc3MTUgNi40NzcxNSAyIDEyIDJDMTcuNTIyOCAyIDIyIDYuNDc3MTUgMjIgMTJDMjIgMTcuNTIyOCAxNy41MjI4IDIyIDEyIDIyWiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8L3N2Zz4K) LineDuotone
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMS4yMTU1IDYuMjgxNjNDMTEuNjEyMyA2LjQwMDY1IDExLjgzNzQgNi44MTg3NyAxMS43MTg0IDcuMjE1NTFMMTEuMTA4IDkuMjVIMTQuNTQyTDE1LjI4MTYgNi43ODQ0OUMxNS40MDA3IDYuMzg3NzQgMTUuODE4OCA2LjE2MjYxIDE2LjIxNTUgNi4yODE2M0MxNi42MTIzIDYuNDAwNjUgMTYuODM3NCA2LjgxODc3IDE2LjcxODQgNy4yMTU1MUwxNi4xMDggOS4yNUgxOEMxOC40MTQyIDkuMjUgMTguNzUgOS41ODU3OSAxOC43NSAxMEMxOC43NSAxMC40MTQyIDE4LjQxNDIgMTAuNzUgMTggMTAuNzVIMTUuNjU4TDE0LjkwOCAxMy4yNUgxN0MxNy40MTQyIDEzLjI1IDE3Ljc1IDEzLjU4NTggMTcuNzUgMTRDMTcuNzUgMTQuNDE0MiAxNy40MTQyIDE0Ljc1IDE3IDE0Ljc1SDE0LjQ1OEwxMy43MTg0IDE3LjIxNTVDMTMuNTk5MyAxNy42MTIzIDEzLjE4MTIgMTcuODM3NCAxMi43ODQ1IDE3LjcxODRDMTIuMzg3NyAxNy41OTkzIDEyLjE2MjYgMTcuMTgxMiAxMi4yODE2IDE2Ljc4NDVMMTIuODkyIDE0Ljc1SDkuNDU4MDJMOC43MTgzNyAxNy4yMTU1QzguNTk5MzUgMTcuNjEyMyA4LjE4MTIzIDE3LjgzNzQgNy43ODQ0OSAxNy43MTg0QzcuMzg3NzQgMTcuNTk5MyA3LjE2MjYxIDE3LjE4MTIgNy4yODE2MyAxNi43ODQ1TDcuODkxOTggMTQuNzVINkM1LjU4NTc5IDE0Ljc1IDUuMjUgMTQuNDE0MiA1LjI1IDE0QzUuMjUgMTMuNTg1OCA1LjU4NTc5IDEzLjI1IDYgMTMuMjVIOC4zNDE5OEw5LjA5MTk4IDEwLjc1SDdDNi41ODU3OSAxMC43NSA2LjI1IDEwLjQxNDIgNi4yNSAxMEM2LjI1IDkuNTg1NzkgNi41ODU3OSA5LjI1IDcgOS4yNUg5LjU0MTk4TDEwLjI4MTYgNi43ODQ0OUMxMC40MDA3IDYuMzg3NzQgMTAuODE4OCA2LjE2MjYxIDExLjIxNTUgNi4yODE2M1pNMTAuNjU4IDEwLjc1SDE0LjA5MkwxMy4zNDIgMTMuMjVIOS45MDgwMkwxMC42NTggMTAuNzVaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTEyIDEuMjVDNi4wNjI5NCAxLjI1IDEuMjUgNi4wNjI5NCAxLjI1IDEyQzEuMjUgMTcuOTM3MSA2LjA2Mjk0IDIyLjc1IDEyIDIyLjc1QzE3LjkzNzEgMjIuNzUgMjIuNzUgMTcuOTM3MSAyMi43NSAxMkMyMi43NSA2LjA2Mjk0IDE3LjkzNzEgMS4yNSAxMiAxLjI1Wk0yLjc1IDEyQzIuNzUgNi44OTEzNyA2Ljg5MTM3IDIuNzUgMTIgMi43NUMxNy4xMDg2IDIuNzUgMjEuMjUgNi44OTEzNyAyMS4yNSAxMkMyMS4yNSAxNy4xMDg2IDE3LjEwODYgMjEuMjUgMTIgMjEuMjVDNi44OTEzNyAyMS4yNSAyLjc1IDE3LjEwODYgMi43NSAxMloiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K) Outline
+class HashtagCircleIcon extends StatelessWidget {
+  /// Creates the `hashtag-circle` icon.
+  ///
+  /// [style] wins, then [SizzleProvider], then [SizzleIconStyle.linear].
+  const HashtagCircleIcon({
+    super.key,
+    this.style,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Style to draw. Falls back to [SizzleProvider] (unless [isolated]), then [SizzleIconStyle.linear].
+  final SizzleIconStyle? style;
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  static const bold = SizzleIconData(
+    name: 'hashtag-circle',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M14.092 10.75L13.342 13.25H9.90802L10.658 10.75H14.092Z" fill="currentColor"/>
+<path d="M12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2ZM11.2155 6.28164C11.6123 6.40067 11.8374 6.81878 11.7184 7.21553L11.108 9.25001H14.542L15.2816 6.7845C15.4007 6.38776 15.8188 6.16262 16.2155 6.28164C16.6123 6.40067 16.8374 6.81878 16.7184 7.21553L16.108 9.25001H18C18.4142 9.25001 18.75 9.5858 18.75 10C18.75 10.4142 18.4142 10.75 18 10.75H15.658L14.908 13.25H17C17.4142 13.25 17.75 13.5858 17.75 14C17.75 14.4142 17.4142 14.75 17 14.75H14.458L13.7184 17.2155C13.5993 17.6123 13.1812 17.8374 12.7845 17.7184C12.3877 17.5994 12.1626 17.1812 12.2816 16.7845L12.892 14.75H9.45802L8.71837 17.2155C8.59935 17.6123 8.18123 17.8374 7.78449 17.7184C7.38774 17.5994 7.16261 17.1812 7.28163 16.7845L7.89198 14.75H6C5.58579 14.75 5.25 14.4142 5.25 14C5.25 13.5858 5.58579 13.25 6 13.25H8.34198L9.09198 10.75H7C6.58579 10.75 6.25 10.4142 6.25 10C6.25 9.5858 6.58579 9.25001 7 9.25001H9.54198L10.2816 6.7845C10.4007 6.38776 10.8188 6.16262 11.2155 6.28164Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  static const boldDuotone = SizzleIconData(
+    name: 'hashtag-circle',
+    style: SizzleIconStyle.boldDuotone,
+    body:
+        r'''<path d="M11.7184 7.21552C11.8374 6.81878 11.6123 6.40067 11.2155 6.28164C10.8188 6.16262 10.4007 6.38776 10.2816 6.7845L9.54198 9.25001H7C6.58579 9.25001 6.25 9.5858 6.25 10C6.25 10.4142 6.58579 10.75 7 10.75H9.09198L8.34198 13.25H6C5.58579 13.25 5.25 13.5858 5.25 14C5.25 14.4142 5.58579 14.75 6 14.75H7.89198L7.28163 16.7845C7.16261 17.1812 7.38774 17.5994 7.78449 17.7184C8.18123 17.8374 8.59935 17.6123 8.71837 17.2155L9.45802 14.75H12.892L12.2816 16.7845C12.1626 17.1812 12.3877 17.5994 12.7845 17.7184C13.1812 17.8374 13.5993 17.6123 13.7184 17.2155L14.458 14.75H17C17.4142 14.75 17.75 14.4142 17.75 14C17.75 13.5858 17.4142 13.25 17 13.25H14.908L15.658 10.75H18C18.4142 10.75 18.75 10.4142 18.75 10C18.75 9.5858 18.4142 9.25001 18 9.25001H16.108L16.7184 7.21552C16.8374 6.81878 16.6123 6.40067 16.2155 6.28164C15.8188 6.16262 15.4007 6.38776 15.2816 6.7845L14.542 9.25001H11.108L11.7184 7.21552ZM14.092 10.75L13.342 13.25H9.90802L10.658 10.75H14.092Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12Z" fill="currentColor"/>''',
+  );
+
+  static const broken = SizzleIconData(
+    name: 'hashtag-circle',
+    style: SizzleIconStyle.broken,
+    body:
+        r'''<path d="M11 7L8 17" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M16 7L13 17" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M18 10H7" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M17 14H6" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M7 3.33782C8.47087 2.48697 10.1786 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 10.1786 2.48697 8.47087 3.33782 7" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  static const linear = SizzleIconData(
+    name: 'hashtag-circle',
+    style: SizzleIconStyle.linear,
+    body:
+        r'''<path d="M11 7L8 17" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M16 7L13 17" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M18 10H7" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M17 14H6" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22Z" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  static const lineDuotone = SizzleIconData(
+    name: 'hashtag-circle',
+    style: SizzleIconStyle.lineDuotone,
+    body:
+        r'''<path d="M11 7L8 17" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M16 7L13 17" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M18 10H7" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M17 14H6" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22Z" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  static const outline = SizzleIconData(
+    name: 'hashtag-circle',
+    style: SizzleIconStyle.outline,
+    body:
+        r'''<path d="M11.2155 6.28163C11.6123 6.40065 11.8374 6.81877 11.7184 7.21551L11.108 9.25H14.542L15.2816 6.78449C15.4007 6.38774 15.8188 6.16261 16.2155 6.28163C16.6123 6.40065 16.8374 6.81877 16.7184 7.21551L16.108 9.25H18C18.4142 9.25 18.75 9.58579 18.75 10C18.75 10.4142 18.4142 10.75 18 10.75H15.658L14.908 13.25H17C17.4142 13.25 17.75 13.5858 17.75 14C17.75 14.4142 17.4142 14.75 17 14.75H14.458L13.7184 17.2155C13.5993 17.6123 13.1812 17.8374 12.7845 17.7184C12.3877 17.5993 12.1626 17.1812 12.2816 16.7845L12.892 14.75H9.45802L8.71837 17.2155C8.59935 17.6123 8.18123 17.8374 7.78449 17.7184C7.38774 17.5993 7.16261 17.1812 7.28163 16.7845L7.89198 14.75H6C5.58579 14.75 5.25 14.4142 5.25 14C5.25 13.5858 5.58579 13.25 6 13.25H8.34198L9.09198 10.75H7C6.58579 10.75 6.25 10.4142 6.25 10C6.25 9.58579 6.58579 9.25 7 9.25H9.54198L10.2816 6.78449C10.4007 6.38774 10.8188 6.16261 11.2155 6.28163ZM10.658 10.75H14.092L13.342 13.25H9.90802L10.658 10.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+<path d="M12 1.25C6.06294 1.25 1.25 6.06294 1.25 12C1.25 17.9371 6.06294 22.75 12 22.75C17.9371 22.75 22.75 17.9371 22.75 12C22.75 6.06294 17.9371 1.25 12 1.25ZM2.75 12C2.75 6.89137 6.89137 2.75 12 2.75C17.1086 2.75 21.25 6.89137 21.25 12C21.25 17.1086 17.1086 21.25 12 21.25C6.89137 21.25 2.75 17.1086 2.75 12Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final SizzleIconStyle fallback = isolated
+        ? SizzleIconStyle.linear
+        : SizzleProvider.maybeOf(context)?.style ?? SizzleIconStyle.linear;
+    final SizzleIconData data = switch (style ?? fallback) {
+      SizzleIconStyle.bold => bold,
+      SizzleIconStyle.boldDuotone => boldDuotone,
+      SizzleIconStyle.broken => broken,
+      SizzleIconStyle.linear => linear,
+      SizzleIconStyle.lineDuotone => lineDuotone,
+      SizzleIconStyle.outline => outline,
+    };
+    return SizzleIcon(
+      data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

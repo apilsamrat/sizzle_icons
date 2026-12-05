@@ -1,0 +1,72 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xLjQ2OTY3IDEuNDY5NjdDMS43NjI1NiAxLjE3Njc4IDIuMjM3MzIgMS4xNzY3OCAyLjUzMDIyIDEuNDY5NjdMMjIuNTMwMiAyMS40Njk3QzIyLjgyMzEgMjEuNzYyNiAyMi44MjMxIDIyLjIzNzMgMjIuNTMwMiAyMi41MzAyQzIyLjIzNzMgMjIuODIzMSAyMS43NjI2IDIyLjgyMzEgMjEuNDY5NyAyMi41MzAyTDE1LjU0NjggMTYuNjA3NEMxNS4yODE2IDE2LjY4NjIgMTQuOTgzOCAxNi42MTg3IDE0Ljc4MzEgMTYuNDAyM0MxMy4yMzkxIDE0LjczNjEgMTAuNzYwOCAxNC43MzYxIDkuMjE2NzQgMTYuNDAyM0M4LjkzNTI0IDE2LjcwNTggOC40NjA5MiAxNi43MjM2IDguMTU3MTcgMTYuNDQyM0M3Ljg1Mzc3IDE2LjE2MDggNy44MzU4OCAxNS42ODY1IDguMTE3MTMgMTUuMzgyOEM5LjM0NjI0IDE0LjA1NjUgMTEuMDIyNCAxMy40OTM0IDEyLjYzMTggMTMuNjkyM0w5LjQyNzY4IDEwLjQ4ODJDOC4xMzIwMSAxMC45MjM0IDYuOTExMjcgMTEuNjk0NiA1Ljg4Mjc2IDEyLjgwNDZDNS42MDEyOCAxMy4xMDc5IDUuMTI2ODggMTMuMTI1OCA0LjgyMzE5IDEyLjg0NDdDNC41MTk4IDEyLjU2MzIgNC41MDIwOSAxMi4wODg4IDQuNzgzMTUgMTEuNzg1MUM1LjgwNjQ2IDEwLjY4MDggNi45OTQ4NiA5Ljg2MDM3IDguMjYzNjIgOS4zMjQxNkw1LjY0OTM2IDYuNzA5OUM0LjUzNzIyIDcuMzU5ODYgMy40OTA2NiA4LjE5MDQ5IDIuNTQ5NzUgOS4yMDZDMi4yNjgzNyA5LjUwOTU3IDEuNzk0MDEgOS41MjgwMiAxLjQ5MDE4IDkuMjQ3MDFDMS4xODY0MiA4Ljk2NTQ5IDEuMTY4NjYgOC40OTAyOCAxLjQ1MDE0IDguMTg2NDdDMi4zOTg5OSA3LjE2MjQzIDMuNDQ1NjcgNi4zMDcxMyA0LjU1NjU4IDUuNjE3MTNMMS40Njk2NyAyLjUzMDIyQzEuMTc2NzggMi4yMzczMiAxLjE3Njc4IDEuNzYyNTYgMS40Njk2NyAxLjQ2OTY3WiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTEyLjAxNzUgMTguNzEzOEMxMi40MzE0IDE4LjcxNCAxMi43NjczIDE5LjA0OTkgMTIuNzY3NSAxOS40NjM4QzEyLjc2NzUgMTkuODc3OSAxMi40MzE1IDIwLjIxMzYgMTIuMDE3NSAyMC4yMTM4QzExLjYwMzMgMjAuMjEzOCAxMS4yNjc2IDE5Ljg3OCAxMS4yNjc1IDE5LjQ2MzhDMTEuMjY3NyAxOS4wNDk4IDExLjYwMzQgMTguNzEzOCAxMi4wMTc1IDE4LjcxMzhaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMTIuMDIwNSA4LjU2NDRDMTQuNjI3MiA4LjU3MDA3IDE3LjIzMjcgOS42NDM3IDE5LjIxNjcgMTEuNzg1MUMxOS40OTc4IDEyLjA4ODggMTkuNDc5IDEyLjU2MzIgMTkuMTc1NyAxMi44NDQ3QzE4Ljg3MiAxMy4xMjU4IDE4LjM5NzYgMTMuMTA4MSAxOC4xMTYyIDEyLjgwNDZDMTYuODYxMSAxMS40NSAxNS4zMTk2IDEwLjU5OTEgMTMuNzA1IDEwLjI0OUwxMi4wMjA1IDguNTY0NFoiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik03LjYzMjc2IDQuMTc2N0MxMi43MzgyIDIuNDk4NyAxOC41MTc5IDMuODM0OTcgMjIuNTQ5NyA4LjE4NjQ3QzIyLjgzMDkgOC40OTAxOSAyMi44MTMxIDguOTY1NTQgMjIuNTA5NyA5LjI0NzAxQzIyLjIwNiA5LjUyODIxIDIxLjczMTYgOS41MDk0IDIxLjQ1MDEgOS4yMDZDMTguMDI1NyA1LjUwOTkyIDEzLjIxNzEgNC4yMzUwMyA4LjgzODgxIDUuMzgyNzZMNy42MzI3NiA0LjE3NjdaIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K)
+class WiFiOffBoldIcon extends StatelessWidget {
+  /// Creates the `wi-fi-off` icon in the bold style.
+  const WiFiOffBoldIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'wi-fi-off',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M1.46967 1.46967C1.76256 1.17678 2.23732 1.17678 2.53022 1.46967L22.5302 21.4697C22.8231 21.7626 22.8231 22.2373 22.5302 22.5302C22.2373 22.8231 21.7626 22.8231 21.4697 22.5302L15.5468 16.6074C15.2816 16.6862 14.9838 16.6187 14.7831 16.4023C13.2391 14.7361 10.7608 14.7361 9.21674 16.4023C8.93524 16.7058 8.46092 16.7236 8.15717 16.4423C7.85377 16.1608 7.83588 15.6865 8.11713 15.3828C9.34624 14.0565 11.0224 13.4934 12.6318 13.6923L9.42768 10.4882C8.13201 10.9234 6.91127 11.6946 5.88276 12.8046C5.60128 13.1079 5.12688 13.1258 4.82319 12.8447C4.5198 12.5632 4.50209 12.0888 4.78315 11.7851C5.80646 10.6808 6.99486 9.86037 8.26362 9.32416L5.64936 6.7099C4.53722 7.35986 3.49066 8.19049 2.54975 9.206C2.26837 9.50957 1.79401 9.52802 1.49018 9.24701C1.18642 8.96549 1.16866 8.49028 1.45014 8.18647C2.39899 7.16243 3.44567 6.30713 4.55658 5.61713L1.46967 2.53022C1.17678 2.23732 1.17678 1.76256 1.46967 1.46967Z" fill="currentColor"/>
+<path d="M12.0175 18.7138C12.4314 18.714 12.7673 19.0499 12.7675 19.4638C12.7675 19.8779 12.4315 20.2136 12.0175 20.2138C11.6033 20.2138 11.2676 19.878 11.2675 19.4638C11.2677 19.0498 11.6034 18.7138 12.0175 18.7138Z" fill="currentColor"/>
+<path d="M12.0205 8.5644C14.6272 8.57007 17.2327 9.6437 19.2167 11.7851C19.4978 12.0888 19.479 12.5632 19.1757 12.8447C18.872 13.1258 18.3976 13.1081 18.1162 12.8046C16.8611 11.45 15.3196 10.5991 13.705 10.249L12.0205 8.5644Z" fill="currentColor"/>
+<path d="M7.63276 4.1767C12.7382 2.4987 18.5179 3.83497 22.5497 8.18647C22.8309 8.49019 22.8131 8.96554 22.5097 9.24701C22.206 9.52821 21.7316 9.5094 21.4501 9.206C18.0257 5.50992 13.2171 4.23503 8.83881 5.38276L7.63276 4.1767Z" fill="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

@@ -1,0 +1,137 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// The `list-check-minimalistic` icon in every style.
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0zIDYuNzVDMyA2LjMzNTc5IDMuMzM1NzkgNiAzLjc1IDZIMjAuNzVDMjEuMTY0MiA2IDIxLjUgNi4zMzU3OSAyMS41IDYuNzVDMjEuNSA3LjE2NDIxIDIxLjE2NDIgNy41IDIwLjc1IDcuNUgzLjc1QzMuMzM1NzkgNy41IDMgNy4xNjQyMSAzIDYuNzVaTTIxLjIxMTMgMTEuMTU4NkMyMS41Mzc5IDExLjQxMzQgMjEuNTk2MSAxMS44ODQ3IDIxLjM0MTQgMTIuMjExM0wxNy40NDE0IDE3LjIxMTNDMTcuMzAyMiAxNy4zODk3IDE3LjA4OTkgMTcuNDk1OCAxNi44NjM2IDE3LjQ5OTlDMTYuNjM3MyAxNy41MDQgMTYuNDIxMyAxNy40MDU3IDE2LjI3NTcgMTcuMjMyNEwxNC4xNzU3IDE0LjczMjRDMTMuOTA5MyAxNC40MTUyIDEzLjk1MDQgMTMuOTQyMSAxNC4yNjc2IDEzLjY3NTdDMTQuNTg0OCAxMy40MDkzIDE1LjA1NzkgMTMuNDUwNCAxNS4zMjQzIDEzLjc2NzZMMTYuODI4NCAxNS41NTgyTDIwLjE1ODYgMTEuMjg4N0MyMC40MTM0IDEwLjk2MjEgMjAuODg0NyAxMC45MDM5IDIxLjIxMTMgMTEuMTU4NlpNMyAxMS43NUMzIDExLjMzNTggMy4zMzU3OSAxMSAzLjc1IDExSDEwLjc1QzExLjE2NDIgMTEgMTEuNSAxMS4zMzU4IDExLjUgMTEuNzVDMTEuNSAxMi4xNjQyIDExLjE2NDIgMTIuNSAxMC43NSAxMi41SDMuNzVDMy4zMzU3OSAxMi41IDMgMTIuMTY0MiAzIDExLjc1Wk0zIDE2Ljc1QzMgMTYuMzM1OCAzLjMzNTc5IDE2IDMuNzUgMTZIMTAuNzVDMTEuMTY0MiAxNiAxMS41IDE2LjMzNTggMTEuNSAxNi43NUMxMS41IDE3LjE2NDIgMTEuMTY0MiAxNy41IDEwLjc1IDE3LjVIMy43NUMzLjMzNTc5IDE3LjUgMyAxNy4xNjQyIDMgMTYuNzVaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iYmxhY2siLz4KPC9zdmc+Cg==) Bold
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTMgNi43NUMzIDYuMzM1NzkgMy4zMzU3OSA2IDMuNzUgNkgyMC43NUMyMS4xNjQyIDYgMjEuNSA2LjMzNTc5IDIxLjUgNi43NUMyMS41IDcuMTY0MjEgMjEuMTY0MiA3LjUgMjAuNzUgNy41SDMuNzVDMy4zMzU3OSA3LjUgMyA3LjE2NDIxIDMgNi43NVpNMyAxMS43NUMzIDExLjMzNTggMy4zMzU3OSAxMSAzLjc1IDExSDEwLjc1QzExLjE2NDIgMTEgMTEuNSAxMS4zMzU4IDExLjUgMTEuNzVDMTEuNSAxMi4xNjQyIDExLjE2NDIgMTIuNSAxMC43NSAxMi41SDMuNzVDMy4zMzU3OSAxMi41IDMgMTIuMTY0MiAzIDExLjc1Wk0zIDE2Ljc1QzMgMTYuMzM1OCAzLjMzNTc5IDE2IDMuNzUgMTZIMTAuNzVDMTEuMTY0MiAxNiAxMS41IDE2LjMzNTggMTEuNSAxNi43NUMxMS41IDE3LjE2NDIgMTEuMTY0MiAxNy41IDEwLjc1IDE3LjVIMy43NUMzLjMzNTc5IDE3LjUgMyAxNy4xNjQyIDMgMTYuNzVaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTIxLjIxMTMgMTEuMTU4N0MyMS41Mzc5IDExLjQxMzQgMjEuNTk2MSAxMS44ODQ3IDIxLjM0MTQgMTIuMjExM0wxNy40NDE0IDE3LjIxMTNDMTcuMzAyMiAxNy4zODk4IDE3LjA4OTkgMTcuNDk1OCAxNi44NjM2IDE3LjQ5OTlDMTYuNjM3MyAxNy41MDQgMTYuNDIxMyAxNy40MDU3IDE2LjI3NTcgMTcuMjMyNEwxNC4xNzU3IDE0LjczMjRDMTMuOTA5MyAxNC40MTUzIDEzLjk1MDUgMTMuOTQyMiAxNC4yNjc2IDEzLjY3NThDMTQuNTg0OCAxMy40MDkzIDE1LjA1NzkgMTMuNDUwNSAxNS4zMjQzIDEzLjc2NzZMMTYuODI4NCAxNS41NTgzTDIwLjE1ODYgMTEuMjg4OEMyMC40MTM0IDEwLjk2MjIgMjAuODg0NyAxMC45MDM5IDIxLjIxMTMgMTEuMTU4N1oiIGZpbGw9ImJsYWNrIi8+Cjwvc3ZnPgo=) BoldDuotone
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMCAxMUwzIDExIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMCAxNkgzIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xNCAxMy41TDE2LjEgMTZMMjAgMTEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTMgNkwxMy41IDZNMTcuNzUgNkwyMCA2IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+Cjwvc3ZnPgo=) Broken
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0yMCA2TDMgNiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMTAgMTFMMyAxMSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMTAgMTZIMyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMTQgMTMuNUwxNi4xIDE2TDIwIDExIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+Cjwvc3ZnPgo=) Linear
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTIwIDZMMyA2IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTEwIDExTDMgMTEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggb3BhY2l0eT0iMC41IiBkPSJNMTAgMTZIMyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMTQgMTMuNUwxNi4xIDE2TDIwIDExIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+Cjwvc3ZnPgo=) LineDuotone
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0yLjI1IDZDMi4yNSA1LjU4NTc5IDIuNTg1NzkgNS4yNSAzIDUuMjVIMjBDMjAuNDE0MiA1LjI1IDIwLjc1IDUuNTg1NzkgMjAuNzUgNkMyMC43NSA2LjQxNDIxIDIwLjQxNDIgNi43NSAyMCA2Ljc1SDNDMi41ODU3OSA2Ljc1IDIuMjUgNi40MTQyMSAyLjI1IDZaTTIwLjQ2MTMgMTAuNDA4NkMyMC43ODc5IDEwLjY2MzQgMjAuODQ2MSAxMS4xMzQ3IDIwLjU5MTQgMTEuNDYxM0wxNi42OTE0IDE2LjQ2MTNDMTYuNTUyMiAxNi42Mzk3IDE2LjMzOTkgMTYuNzQ1OCAxNi4xMTM2IDE2Ljc0OTlDMTUuODg3MyAxNi43NTQgMTUuNjcxMyAxNi42NTU3IDE1LjUyNTcgMTYuNDgyNEwxMy40MjU3IDEzLjk4MjRDMTMuMTU5MyAxMy42NjUyIDEzLjIwMDQgMTMuMTkyMSAxMy41MTc2IDEyLjkyNTdDMTMuODM0OCAxMi42NTkzIDE0LjMwNzkgMTIuNzAwNCAxNC41NzQzIDEzLjAxNzZMMTYuMDc4NCAxNC44MDgyTDE5LjQwODYgMTAuNTM4N0MxOS42NjM0IDEwLjIxMjEgMjAuMTM0NyAxMC4xNTM5IDIwLjQ2MTMgMTAuNDA4NlpNMi4yNSAxMUMyLjI1IDEwLjU4NTggMi41ODU3OSAxMC4yNSAzIDEwLjI1SDEwQzEwLjQxNDIgMTAuMjUgMTAuNzUgMTAuNTg1OCAxMC43NSAxMUMxMC43NSAxMS40MTQyIDEwLjQxNDIgMTEuNzUgMTAgMTEuNzVIM0MyLjU4NTc5IDExLjc1IDIuMjUgMTEuNDE0MiAyLjI1IDExWk0yLjI1IDE2QzIuMjUgMTUuNTg1OCAyLjU4NTc5IDE1LjI1IDMgMTUuMjVIMTBDMTAuNDE0MiAxNS4yNSAxMC43NSAxNS41ODU4IDEwLjc1IDE2QzEwLjc1IDE2LjQxNDIgMTAuNDE0MiAxNi43NSAxMCAxNi43NUgzQzIuNTg1NzkgMTYuNzUgMi4yNSAxNi40MTQyIDIuMjUgMTZaIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZmlsbD0iYmxhY2siLz4KPC9zdmc+Cg==) Outline
+class ListCheckMinimalisticIcon extends StatelessWidget {
+  /// Creates the `list-check-minimalistic` icon.
+  ///
+  /// [style] wins, then [SizzleProvider], then [SizzleIconStyle.linear].
+  const ListCheckMinimalisticIcon({
+    super.key,
+    this.style,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Style to draw. Falls back to [SizzleProvider] (unless [isolated]), then [SizzleIconStyle.linear].
+  final SizzleIconStyle? style;
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  static const bold = SizzleIconData(
+    name: 'list-check-minimalistic',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M3 6.75C3 6.33579 3.33579 6 3.75 6H20.75C21.1642 6 21.5 6.33579 21.5 6.75C21.5 7.16421 21.1642 7.5 20.75 7.5H3.75C3.33579 7.5 3 7.16421 3 6.75ZM21.2113 11.1586C21.5379 11.4134 21.5961 11.8847 21.3414 12.2113L17.4414 17.2113C17.3022 17.3897 17.0899 17.4958 16.8636 17.4999C16.6373 17.504 16.4213 17.4057 16.2757 17.2324L14.1757 14.7324C13.9093 14.4152 13.9504 13.9421 14.2676 13.6757C14.5848 13.4093 15.0579 13.4504 15.3243 13.7676L16.8284 15.5582L20.1586 11.2887C20.4134 10.9621 20.8847 10.9039 21.2113 11.1586ZM3 11.75C3 11.3358 3.33579 11 3.75 11H10.75C11.1642 11 11.5 11.3358 11.5 11.75C11.5 12.1642 11.1642 12.5 10.75 12.5H3.75C3.33579 12.5 3 12.1642 3 11.75ZM3 16.75C3 16.3358 3.33579 16 3.75 16H10.75C11.1642 16 11.5 16.3358 11.5 16.75C11.5 17.1642 11.1642 17.5 10.75 17.5H3.75C3.33579 17.5 3 17.1642 3 16.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  static const boldDuotone = SizzleIconData(
+    name: 'list-check-minimalistic',
+    style: SizzleIconStyle.boldDuotone,
+    body:
+        r'''<path d="M21.2113 11.1587C21.5379 11.4134 21.5961 11.8847 21.3414 12.2113L17.4414 17.2113C17.3022 17.3898 17.0899 17.4958 16.8636 17.4999C16.6373 17.504 16.4213 17.4057 16.2757 17.2324L14.1757 14.7324C13.9093 14.4153 13.9505 13.9422 14.2676 13.6758C14.5848 13.4093 15.0579 13.4505 15.3243 13.7676L16.8284 15.5583L20.1586 11.2888C20.4134 10.9622 20.8847 10.9039 21.2113 11.1587Z" fill="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M3 6.75C3 6.33579 3.33579 6 3.75 6H20.75C21.1642 6 21.5 6.33579 21.5 6.75C21.5 7.16421 21.1642 7.5 20.75 7.5H3.75C3.33579 7.5 3 7.16421 3 6.75ZM3 11.75C3 11.3358 3.33579 11 3.75 11H10.75C11.1642 11 11.5 11.3358 11.5 11.75C11.5 12.1642 11.1642 12.5 10.75 12.5H3.75C3.33579 12.5 3 12.1642 3 11.75ZM3 16.75C3 16.3358 3.33579 16 3.75 16H10.75C11.1642 16 11.5 16.3358 11.5 16.75C11.5 17.1642 11.1642 17.5 10.75 17.5H3.75C3.33579 17.5 3 17.1642 3 16.75Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  static const broken = SizzleIconData(
+    name: 'list-check-minimalistic',
+    style: SizzleIconStyle.broken,
+    body:
+        r'''<path d="M10 11L3 11" stroke-linecap="round" stroke="currentColor"/>
+<path d="M10 16H3" stroke-linecap="round" stroke="currentColor"/>
+<path d="M14 13.5L16.1 16L20 11" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M3 6L13.5 6M17.75 6L20 6" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  static const linear = SizzleIconData(
+    name: 'list-check-minimalistic',
+    style: SizzleIconStyle.linear,
+    body: r'''<path d="M20 6L3 6" stroke-linecap="round" stroke="currentColor"/>
+<path d="M10 11L3 11" stroke-linecap="round" stroke="currentColor"/>
+<path d="M10 16H3" stroke-linecap="round" stroke="currentColor"/>
+<path d="M14 13.5L16.1 16L20 11" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+  );
+
+  static const lineDuotone = SizzleIconData(
+    name: 'list-check-minimalistic',
+    style: SizzleIconStyle.lineDuotone,
+    body:
+        r'''<path d="M14 13.5L16.1 16L20 11" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M20 6L3 6" stroke-linecap="round" stroke="currentColor"/>
+
+<path opacity="0.5" d="M10 11L3 11" stroke-linecap="round" stroke="currentColor"/>
+
+<path opacity="0.5" d="M10 16H3" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  static const outline = SizzleIconData(
+    name: 'list-check-minimalistic',
+    style: SizzleIconStyle.outline,
+    body:
+        r'''<path d="M2.25 6C2.25 5.58579 2.58579 5.25 3 5.25H20C20.4142 5.25 20.75 5.58579 20.75 6C20.75 6.41421 20.4142 6.75 20 6.75H3C2.58579 6.75 2.25 6.41421 2.25 6ZM20.4613 10.4086C20.7879 10.6634 20.8461 11.1347 20.5914 11.4613L16.6914 16.4613C16.5522 16.6397 16.3399 16.7458 16.1136 16.7499C15.8873 16.754 15.6713 16.6557 15.5257 16.4824L13.4257 13.9824C13.1593 13.6652 13.2004 13.1921 13.5176 12.9257C13.8348 12.6593 14.3079 12.7004 14.5743 13.0176L16.0784 14.8082L19.4086 10.5387C19.6634 10.2121 20.1347 10.1539 20.4613 10.4086ZM2.25 11C2.25 10.5858 2.58579 10.25 3 10.25H10C10.4142 10.25 10.75 10.5858 10.75 11C10.75 11.4142 10.4142 11.75 10 11.75H3C2.58579 11.75 2.25 11.4142 2.25 11ZM2.25 16C2.25 15.5858 2.58579 15.25 3 15.25H10C10.4142 15.25 10.75 15.5858 10.75 16C10.75 16.4142 10.4142 16.75 10 16.75H3C2.58579 16.75 2.25 16.4142 2.25 16Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final SizzleIconStyle fallback = isolated
+        ? SizzleIconStyle.linear
+        : SizzleProvider.maybeOf(context)?.style ?? SizzleIconStyle.linear;
+    final SizzleIconData data = switch (style ?? fallback) {
+      SizzleIconStyle.bold => bold,
+      SizzleIconStyle.boldDuotone => boldDuotone,
+      SizzleIconStyle.broken => broken,
+      SizzleIconStyle.linear => linear,
+      SizzleIconStyle.lineDuotone => lineDuotone,
+      SizzleIconStyle.outline => outline,
+    };
+    return SizzleIcon(
+      data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

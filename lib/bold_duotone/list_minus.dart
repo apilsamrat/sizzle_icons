@@ -1,0 +1,75 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxnIG9wYWNpdHk9IjAuNSI+CjxwYXRoIGQ9Ik0xMSAxNy4yNUMxMS40MTQyIDE3LjI1IDExLjc1IDE3LjU4NTggMTEuNzUgMThDMTEuNzUgMTguNDE0MiAxMS40MTQyIDE4Ljc1IDExIDE4Ljc1SDNDMi41ODU3OSAxOC43NSAyLjI1IDE4LjQxNDIgMi4yNSAxOEMyLjI1IDE3LjU4NTggMi41ODU3OSAxNy4yNSAzIDE3LjI1SDExWiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTExIDEzLjI1QzExLjQxNDIgMTMuMjUgMTEuNzUgMTMuNTg1OCAxMS43NSAxNEMxMS43NSAxNC40MTQyIDExLjQxNDIgMTQuNzUgMTEgMTQuNzVIM0MyLjU4NTc5IDE0Ljc1IDIuMjUgMTQuNDE0MiAyLjI1IDE0QzIuMjUgMTMuNTg1OCAyLjU4NTc5IDEzLjI1IDMgMTMuMjVIMTFaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMjEgOS4yNUMyMS40MTQyIDkuMjUgMjEuNzUgOS41ODU3OSAyMS43NSAxMEMyMS43NSAxMC40MTQyIDIxLjQxNDIgMTAuNzUgMjEgMTAuNzVIM0MyLjU4NTc5IDEwLjc1IDIuMjUgMTAuNDE0MiAyLjI1IDEwQzIuMjUgOS41ODU3OSAyLjU4NTc5IDkuMjUgMyA5LjI1SDIxWiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTIxIDUuMjVDMjEuNDE0MiA1LjI1IDIxLjc1IDUuNTg1NzkgMjEuNzUgNkMyMS43NSA2LjQxNDIxIDIxLjQxNDIgNi43NSAyMSA2Ljc1SDNDMi41ODU3OSA2Ljc1IDIuMjUgNi40MTQyMSAyLjI1IDZDMi4yNSA1LjU4NTc5IDIuNTg1NzkgNS4yNSAzIDUuMjVIMjFaIiBmaWxsPSJibGFjayIvPgo8L2c+CjxwYXRoIGQ9Ik0yMSAxNS43NUMyMS40MTQyIDE1Ljc1IDIxLjc1IDE2LjA4NTggMjEuNzUgMTYuNUMyMS43NSAxNi45MTQyIDIxLjQxNDIgMTcuMjUgMjEgMTcuMjVIMTRDMTMuNTg1OCAxNy4yNSAxMy4yNSAxNi45MTQyIDEzLjI1IDE2LjVDMTMuMjUgMTYuMDg1OCAxMy41ODU4IDE1Ljc1IDE0IDE1Ljc1SDIxWiIgZmlsbD0iYmxhY2siLz4KPC9zdmc+Cg==)
+class ListMinusBoldDuotoneIcon extends StatelessWidget {
+  /// Creates the `list-minus` icon in the boldDuotone style.
+  const ListMinusBoldDuotoneIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'list-minus',
+    style: SizzleIconStyle.boldDuotone,
+    body:
+        r'''<path d="M21 15.75C21.4142 15.75 21.75 16.0858 21.75 16.5C21.75 16.9142 21.4142 17.25 21 17.25H14C13.5858 17.25 13.25 16.9142 13.25 16.5C13.25 16.0858 13.5858 15.75 14 15.75H21Z" fill="currentColor"/>''',
+    accent: r'''<g opacity="0.5">
+<path d="M11 17.25C11.4142 17.25 11.75 17.5858 11.75 18C11.75 18.4142 11.4142 18.75 11 18.75H3C2.58579 18.75 2.25 18.4142 2.25 18C2.25 17.5858 2.58579 17.25 3 17.25H11Z" fill="currentColor"/>
+<path d="M11 13.25C11.4142 13.25 11.75 13.5858 11.75 14C11.75 14.4142 11.4142 14.75 11 14.75H3C2.58579 14.75 2.25 14.4142 2.25 14C2.25 13.5858 2.58579 13.25 3 13.25H11Z" fill="currentColor"/>
+<path d="M21 9.25C21.4142 9.25 21.75 9.58579 21.75 10C21.75 10.4142 21.4142 10.75 21 10.75H3C2.58579 10.75 2.25 10.4142 2.25 10C2.25 9.58579 2.58579 9.25 3 9.25H21Z" fill="currentColor"/>
+<path d="M21 5.25C21.4142 5.25 21.75 5.58579 21.75 6C21.75 6.41421 21.4142 6.75 21 6.75H3C2.58579 6.75 2.25 6.41421 2.25 6C2.25 5.58579 2.58579 5.25 3 5.25H21Z" fill="currentColor"/>
+</g>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

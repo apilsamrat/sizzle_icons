@@ -1,0 +1,81 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxnIG9wYWNpdHk9IjAuNSI+CjxwYXRoIGQ9Ik0xOC42MTYyIDE1LjQzODVDMTkuMjk2NyAxNS45OTc0IDE5LjkxMTIgMTYuNjQzMiAyMC40NDE0IDE3LjM2NTJDMTguNjY2NCAyMC4xNTE1IDE1LjU0OTQgMjIgMTIuMDAxIDIyQzEwLjcxODcgMjIgOS40OTI3NyAyMS43NTgxIDguMzY2MjEgMjEuMzE4NEMxMi4yNjkyIDIwLjQ0NzIgMTUuOTQzNCAxOC4zMTI3IDE4LjYxNjIgMTUuNDM4NVoiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMi4wMTg2IDEyLjk5MzJDMTMuOTQxMiAxMy4wMzg4IDE1Ljc4NjYgMTMuNTkzIDE3LjM4MDkgMTQuNTYyNUMxNC40OTIyIDE3LjU5NzkgMTAuMzkyMyAxOS43MDI1IDYuMjE1ODIgMjAuMTU3MkM1LjMzNjU2IDE5LjUzMjUgNC41NjI0OSAxOC43Njk0IDMuOTI1NzggMTcuODk5NEM3LjAwMzMxIDE3LjQxOTIgOS44MTI3NiAxNS43OTg3IDExLjc1NjggMTMuMzI1MkwxMi4wMTg2IDEyLjk5MzJaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMTAuODI5MSA2LjgxMTUyQzE0Ljg4MzYgNi44OTAzMSAxOC43NTM2IDguNTE3OTggMjEuNjI1IDExLjM1ODRMMjEuNjI3IDExLjM2MDRMMjEuOTk4IDExLjczMjRDMjIuMDAwNCAxMS44MjEyIDIyLjAwMSAxMS45MTA3IDIyLjAwMSAxMkMyMi4wMDEgMTMuMzg3NSAyMS43MTg4IDE0LjcwOTEgMjEuMjA4IDE1LjkxMDJDMTguOTY1OCAxMy4yMDgxIDE1LjYzODQgMTEuNTg2NyAxMi4wODIgMTEuNDk0MUMxMS4yNTM1IDEwLjA1IDEwLjgzMTQgOC40MzQ4NCAxMC44MjkxIDYuODExNTJaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMTIuMDQ4OCAyQzE2LjYzMjUgMi4wMjE0MiAyMC40ODc0IDUuMTI2NyAyMS42NDU1IDkuMzQ3NjZDMTguNjU2NyA2LjgzODk2IDE0Ljg4MjMgNS40MTAxIDEwLjk0NzMgNS4zMTM0OEMxMS4wNjUyIDQuNTc1MzMgMTEuMjcxNiAzLjg0NTUzIDExLjU2ODQgMy4xNDA2MkwxMi4wNDg4IDJaIiBmaWxsPSJibGFjayIvPgo8L2c+CjxnIG9wYWNpdHk9IjAuNSI+CjxwYXRoIGQ9Ik0xOC42MTYyIDE1LjQzODVDMTkuMjk2NyAxNS45OTc0IDE5LjkxMTIgMTYuNjQzMiAyMC40NDE0IDE3LjM2NTJDMTguNjY2NCAyMC4xNTE1IDE1LjU0OTQgMjIgMTIuMDAxIDIyQzEwLjcxODcgMjIgOS40OTI3NyAyMS43NTgxIDguMzY2MjEgMjEuMzE4NEMxMi4yNjkyIDIwLjQ0NzIgMTUuOTQzNCAxOC4zMTI3IDE4LjYxNjIgMTUuNDM4NVoiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMi4wMTg2IDEyLjk5MzJDMTMuOTQxMiAxMy4wMzg4IDE1Ljc4NjYgMTMuNTkzIDE3LjM4MDkgMTQuNTYyNUMxNC40OTIyIDE3LjU5NzkgMTAuMzkyMyAxOS43MDI1IDYuMjE1ODIgMjAuMTU3MkM1LjMzNjU2IDE5LjUzMjUgNC41NjI0OSAxOC43Njk0IDMuOTI1NzggMTcuODk5NEM3LjAwMzMxIDE3LjQxOTIgOS44MTI3NiAxNS43OTg3IDExLjc1NjggMTMuMzI1MkwxMi4wMTg2IDEyLjk5MzJaIiBmaWxsPSJibGFjayIvPgo8L2c+CjxwYXRoIGQ9Ik00Ljg2NDI2IDQuOTk0MTRDNC4wNTUxMSA4LjYwNDQxIDQuMzc3OTggMTIuMzc1NSA1LjgzMzAxIDE1Ljg1NzRDNC45NDkzMiAxNi4xODcgNC4wMTkyMyAxNi40MDQyIDMuMDY1NDMgMTYuNDk3MUMyLjM4MzcgMTUuMTQ1MyAyLjAwMDA1IDEzLjYxNzMgMiAxMkMyIDkuMjc0NjcgMy4wOTAyOSA2LjgwMzczIDQuODU4NCA1TDQuODY0MjYgNC45OTQxNFoiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMC4xODQ2IDIuNTU4NTlDOC44NjU4IDUuNjkwNyA5LjA4MjMyIDkuMjM5NzcgMTAuNzQ3MSAxMi4xODI2TDEwLjU3NjIgMTIuMzk4NEM5LjY0ODIgMTMuNTc5MSA4LjQ5NDk2IDE0LjUzOTIgNy4yMDAyIDE1LjIzNzNDNS42MjI0IDExLjQzMzMgNS41MTQ3NCA3LjI2MTk0IDYuODc4OTEgMy40MDgyQzcuOTMwODYgMi43Nzk4NSA5LjEwODM5IDIuMzM5NDYgMTAuMzY0MyAyLjEzMjgxTDEwLjE4NDYgMi41NTg1OVoiIGZpbGw9ImJsYWNrIi8+Cjwvc3ZnPgo=)
+class VolleyballBoldDuotoneIcon extends StatelessWidget {
+  /// Creates the `volleyball` icon in the boldDuotone style.
+  const VolleyballBoldDuotoneIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'volleyball',
+    style: SizzleIconStyle.boldDuotone,
+    body:
+        r'''<path d="M4.86426 4.99414C4.05511 8.60441 4.37798 12.3755 5.83301 15.8574C4.94932 16.187 4.01923 16.4042 3.06543 16.4971C2.3837 15.1453 2.00005 13.6173 2 12C2 9.27467 3.09029 6.80373 4.8584 5L4.86426 4.99414Z" fill="currentColor"/>
+<path d="M10.1846 2.55859C8.8658 5.6907 9.08232 9.23977 10.7471 12.1826L10.5762 12.3984C9.6482 13.5791 8.49496 14.5392 7.2002 15.2373C5.6224 11.4333 5.51474 7.26194 6.87891 3.4082C7.93086 2.77985 9.10839 2.33946 10.3643 2.13281L10.1846 2.55859Z" fill="currentColor"/>''',
+    accent: r'''<g opacity="0.5">
+<path d="M18.6162 15.4385C19.2967 15.9974 19.9112 16.6432 20.4414 17.3652C18.6664 20.1515 15.5494 22 12.001 22C10.7187 22 9.49277 21.7581 8.36621 21.3184C12.2692 20.4472 15.9434 18.3127 18.6162 15.4385Z" fill="currentColor"/>
+<path d="M12.0186 12.9932C13.9412 13.0388 15.7866 13.593 17.3809 14.5625C14.4922 17.5979 10.3923 19.7025 6.21582 20.1572C5.33656 19.5325 4.56249 18.7694 3.92578 17.8994C7.00331 17.4192 9.81276 15.7987 11.7568 13.3252L12.0186 12.9932Z" fill="currentColor"/>
+<path d="M10.8291 6.81152C14.8836 6.89031 18.7536 8.51798 21.625 11.3584L21.627 11.3604L21.998 11.7324C22.0004 11.8212 22.001 11.9107 22.001 12C22.001 13.3875 21.7188 14.7091 21.208 15.9102C18.9658 13.2081 15.6384 11.5867 12.082 11.4941C11.2535 10.05 10.8314 8.43484 10.8291 6.81152Z" fill="currentColor"/>
+<path d="M12.0488 2C16.6325 2.02142 20.4874 5.1267 21.6455 9.34766C18.6567 6.83896 14.8823 5.4101 10.9473 5.31348C11.0652 4.57533 11.2716 3.84553 11.5684 3.14062L12.0488 2Z" fill="currentColor"/>
+</g>
+
+<g opacity="0.5">
+<path d="M18.6162 15.4385C19.2967 15.9974 19.9112 16.6432 20.4414 17.3652C18.6664 20.1515 15.5494 22 12.001 22C10.7187 22 9.49277 21.7581 8.36621 21.3184C12.2692 20.4472 15.9434 18.3127 18.6162 15.4385Z" fill="currentColor"/>
+<path d="M12.0186 12.9932C13.9412 13.0388 15.7866 13.593 17.3809 14.5625C14.4922 17.5979 10.3923 19.7025 6.21582 20.1572C5.33656 19.5325 4.56249 18.7694 3.92578 17.8994C7.00331 17.4192 9.81276 15.7987 11.7568 13.3252L12.0186 12.9932Z" fill="currentColor"/>
+</g>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

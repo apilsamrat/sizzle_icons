@@ -1,0 +1,78 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMi4wMTc0IDE4LjcxNDJDMTIuNDMxNiAxOC43MTQyIDEyLjc2NzQgMTkuMDUgMTIuNzY3NCAxOS40NjQyQzEyLjc2NzQgMTkuODc4NCAxMi40MzE2IDIwLjIxNDIgMTIuMDE3NCAyMC4yMTQyQzExLjYwMzIgMjAuMjE0MiAxMS4yNjc0IDE5Ljg3ODQgMTEuMjY3NCAxOS40NjQyQzExLjI2NzQgMTkuMDUgMTEuNjAzMiAxOC43MTQyIDEyLjAxNzQgMTguNzE0MloiIGZpbGw9ImJsYWNrIi8+CjxwYXRoIGQ9Ik04LjExNzAxIDE1LjM4MzFDMTAuMjU0OCAxMy4wNzYgMTMuNzQ1OSAxMy4wNzU5IDE1Ljg4MzYgMTUuMzgzMUMxNi4xNjUgMTUuNjg2OCAxNi4xNDcgMTYuMTYxMSAxNS44NDM2IDE2LjQ0MjdDMTUuNTM5NyAxNi43MjQxIDE1LjA2NDUgMTYuNzA2NSAxNC43ODMgMTYuNDAyN0MxMy4yMzg5IDE0LjczNjIgMTAuNzYwNyAxNC43MzYxIDkuMjE2NjIgMTYuNDAyN0M4LjkzNTA4IDE2LjcwNjIgOC40NjA4IDE2LjcyNDEgOC4xNTcwNSAxNi40NDI3QzcuODUzNTUgMTYuMTYxMiA3LjgzNTczIDE1LjY4NjkgOC4xMTcwMSAxNS4zODMxWiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTQuNzgzMDMgMTEuNzg0NUM3LjA0MTQzIDkuMzQ3MSAxMC4xMTU2IDguMjg0ODMgMTMuMDg4NyA4LjYyNjNDMTMuNTAwMSA4LjY3MzU3IDEzLjc5NTkgOS4wNDU5OCAxMy43NDg4IDkuNDU3MzVDMTMuNzAxNCA5Ljg2ODYzIDEzLjMyOTEgMTAuMTYzOCAxMi45MTc4IDEwLjExNjVDMTAuNDIwNCA5LjgyOTY1IDcuODE3MyAxMC43MTU5IDUuODgyNjQgMTIuODA0QzUuNjAxMTEgMTMuMTA3NyA1LjEyNjg3IDEzLjEyNTUgNC44MjMwNyAxMi44NDQxQzQuNTE5NzUgMTIuNTYyNSA0LjUwMTY5IDEyLjA4ODIgNC43ODMwMyAxMS43ODQ1WiIgZmlsbD0iYmxhY2siLz4KPHBhdGggZD0iTTIxLjQ2OTYgNC40NjkwN0MyMS43NjI0IDQuMTc2NSAyMi4yMzczIDQuMTc2NDUgMjIuNTMwMSA0LjQ2OTA3QzIyLjgyMjkgNC43NjE4OCAyMi44MjI3IDUuMjM2NyAyMi41MzAxIDUuNTI5NjJMMjAuMDYwNCA3Ljk5OTM0TDIyLjUzMDEgMTAuNDY5MUMyMi44MjI5IDEwLjc2MTkgMjIuODIyNyAxMS4yMzY3IDIyLjUzMDEgMTEuNTI5NkMyMi4yMzcyIDExLjgyMjUgMjEuNzYyNCAxMS44MjI1IDIxLjQ2OTYgMTEuNTI5NkwxOC45OTk4IDkuMDU5ODlMMTYuNTMwMSAxMS41Mjk2QzE2LjIzNzIgMTEuODIyNSAxNS43NjI0IDExLjgyMjUgMTUuNDY5NiAxMS41Mjk2QzE1LjE3NjggMTEuMjM2NyAxNS4xNzY3IDEwLjc2MTkgMTUuNDY5NiAxMC40NjkxTDE3LjkzOTMgNy45OTkzNEwxNS40Njk2IDUuNTI5NjJDMTUuMTc2OCA1LjIzNjcxIDE1LjE3NjcgNC43NjE5IDE1LjQ2OTYgNC40NjkwN0MxNS43NjI0IDQuMTc2NDkgMTYuMjM3MyA0LjE3NjQ1IDE2LjUzMDEgNC40NjkwN0wxOC45OTk4IDYuOTM4OEwyMS40Njk2IDQuNDY5MDdaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMS40NTAwMiA4LjE4Njg0QzQuNjIzMjQgNC43NjE5NyA4Ljg4OTczIDMuMTk2NDkgMTMuMDY2MiAzLjUxNjkyQzEzLjQ3ODkgMy41NDg4MiAxMy43ODgxIDMuOTA4OSAxMy43NTY3IDQuMzIxNjFDMTMuNzI0OSA0LjczNDQ3IDEzLjM2MzkgNS4wNDM2MiAxMi45NTEgNS4wMTIwNEM5LjIzMjM1IDQuNzI2ODIgNS40MTI2NCA2LjExNjE2IDIuNTQ5NjMgOS4yMDYzOEMyLjI2ODIyIDkuNTA5OTggMS43OTM4OCA5LjUyODUgMS40OTAwNiA5LjI0NzM5QzEuMTg2MjEgOC45NjU4OCAxLjE2ODUyIDguNDkwNjkgMS40NTAwMiA4LjE4Njg0WiIgZmlsbD0iYmxhY2siLz4KPC9zdmc+Cg==)
+class WiFiXBoldIcon extends StatelessWidget {
+  /// Creates the `wi-fi-x` icon in the bold style.
+  const WiFiXBoldIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'wi-fi-x',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M12.0174 18.7142C12.4316 18.7142 12.7674 19.05 12.7674 19.4642C12.7674 19.8784 12.4316 20.2142 12.0174 20.2142C11.6032 20.2142 11.2674 19.8784 11.2674 19.4642C11.2674 19.05 11.6032 18.7142 12.0174 18.7142Z" fill="currentColor"/>
+<path d="M8.11701 15.3831C10.2548 13.076 13.7459 13.0759 15.8836 15.3831C16.165 15.6868 16.147 16.1611 15.8436 16.4427C15.5397 16.7241 15.0645 16.7065 14.783 16.4027C13.2389 14.7362 10.7607 14.7361 9.21662 16.4027C8.93508 16.7062 8.4608 16.7241 8.15705 16.4427C7.85355 16.1612 7.83573 15.6869 8.11701 15.3831Z" fill="currentColor"/>
+<path d="M4.78303 11.7845C7.04143 9.3471 10.1156 8.28483 13.0887 8.6263C13.5001 8.67357 13.7959 9.04598 13.7488 9.45735C13.7014 9.86863 13.3291 10.1638 12.9178 10.1165C10.4204 9.82965 7.8173 10.7159 5.88264 12.804C5.60111 13.1077 5.12687 13.1255 4.82307 12.8441C4.51975 12.5625 4.50169 12.0882 4.78303 11.7845Z" fill="currentColor"/>
+<path d="M21.4696 4.46907C21.7624 4.1765 22.2373 4.17645 22.5301 4.46907C22.8229 4.76188 22.8227 5.2367 22.5301 5.52962L20.0604 7.99934L22.5301 10.4691C22.8229 10.7619 22.8227 11.2367 22.5301 11.5296C22.2372 11.8225 21.7624 11.8225 21.4696 11.5296L18.9998 9.05989L16.5301 11.5296C16.2372 11.8225 15.7624 11.8225 15.4696 11.5296C15.1768 11.2367 15.1767 10.7619 15.4696 10.4691L17.9393 7.99934L15.4696 5.52962C15.1768 5.23671 15.1767 4.7619 15.4696 4.46907C15.7624 4.17649 16.2373 4.17645 16.5301 4.46907L18.9998 6.9388L21.4696 4.46907Z" fill="currentColor"/>
+<path d="M1.45002 8.18684C4.62324 4.76197 8.88973 3.19649 13.0662 3.51692C13.4789 3.54882 13.7881 3.9089 13.7567 4.32161C13.7249 4.73447 13.3639 5.04362 12.951 5.01204C9.23235 4.72682 5.41264 6.11616 2.54963 9.20638C2.26822 9.50998 1.79388 9.5285 1.49006 9.24739C1.18621 8.96588 1.16852 8.49069 1.45002 8.18684Z" fill="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}
+
+@Deprecated(
+  'Normalized modifier suffix to geometric convention (-cross -> -x). Deprecated since 2026-11-28. Use WiFiXBoldIcon instead.',
+)
+typedef WiFiCrossBoldIcon = WiFiXBoldIcon;

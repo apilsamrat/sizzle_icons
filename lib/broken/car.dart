@@ -1,0 +1,76 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xOC42ODc1IDIwLjg0MzFWMTguNDgzN0MxOS43ODM1IDE4LjQ3NjQgMjAuNDk3NiAxOC40MzE2IDIxLjAwMSAxOC4xNTcyVjIwLjg0MzFDMjEuMDAxIDIxLjM4ODMgMjEuMDAxIDIxLjY2MSAyMC44MzE2IDIxLjgzMDRDMjAuNjYyMiAyMS45OTk4IDIwLjM4OTUgMjEuOTk5OCAxOS44NDQyIDIxLjk5OThDMTkuMjk4OSAyMS45OTk4IDE5LjAyNjMgMjEuOTk5OCAxOC44NTY5IDIxLjgzMDRDMTguNjg3NSAyMS42NjEgMTguNjg3NSAyMS4zODgzIDE4LjY4NzUgMjAuODQzMVoiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTMgMjAuODQzMVYxOC4xNTcyQzMuNTAzNDEgMTguNDMxNiA0LjIxNzQ3IDE4LjQ3NjQgNS4zMTM0OCAxOC40ODM3VjIwLjg0MzFDNS4zMTM0OCAyMS4zODgzIDUuMzEzNDggMjEuNjYxIDUuMTQ0MDggMjEuODMwNEM0Ljk3NDY4IDIxLjk5OTggNC43MDIwMyAyMS45OTk4IDQuMTU2NzQgMjEuOTk5OEMzLjYxMTQ1IDIxLjk5OTggMy4zMzg4IDIxLjk5OTggMy4xNjk0IDIxLjgzMDRDMyAyMS42NjEgMyAyMS4zODgzIDMgMjAuODQzMVoiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTYgMTguNDg1NEgxOEMxOS44ODU2IDE4LjQ4NTQgMjAuODI4NCAxOC40ODU0IDIxLjQxNDIgMTcuODI4NUMyMiAxNy4xNzE2IDIyIDE2LjExNDQgMjIgMTRDMjIgMTEuODg1NiAyMiAxMC44Mjg0IDIxLjQxNDIgMTAuMTcxNUMyMC44Mjg0IDkuNTE0NjUgMTkuODg1NiA5LjUxNDY1IDE4IDkuNTE0NjVINkM0LjExNDM4IDkuNTE0NjUgMy4xNzE1NyA5LjUxNDY1IDIuNTg1NzkgMTAuMTcxNUMyIDEwLjgyODQgMiAxMS44ODU2IDIgMTRDMiAxNi4xMTQ0IDIgMTcuMTcxNiAyLjU4NTc5IDE3LjgyODVDMy4xNzE1NyAxOC40ODU0IDQuMTE0MzggMTguNDg1NCA2IDE4LjQ4NTRaIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik02LjI1NTg2IDEzQzYuMjU1ODYgMTMuNDE0MiA1LjkyMDA3IDEzLjc1IDUuNTA1ODYgMTMuNzVDNS4wOTE2NSAxMy43NSA0Ljc1NTg2IDEzLjQxNDIgNC43NTU4NiAxM0M0Ljc1NTg2IDEyLjU4NTggNS4wOTE2NSAxMi4yNSA1LjUwNTg2IDEyLjI1QzUuOTIwMDcgMTIuMjUgNi4yNTU4NiAxMi41ODU4IDYuMjU1ODYgMTNaIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xOS4yNzM0IDEzQzE5LjI3MzQgMTMuNDE0MiAxOC45Mzc3IDEzLjc1IDE4LjUyMzQgMTMuNzVDMTguMTA5MiAxMy43NSAxNy43NzM0IDEzLjQxNDIgMTcuNzczNCAxM0MxNy43NzM0IDEyLjU4NTggMTguMTA5MiAxMi4yNSAxOC41MjM0IDEyLjI1QzE4LjkzNzcgMTIuMjUgMTkuMjczNCAxMi41ODU4IDE5LjI3MzQgMTNaIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik04Ljk4ODA2IDIuMDI3NjlDNy42MTEwMyAyLjA4MjYxIDYuODYzMjggMi4yNDY0MyA2LjE5NDg4IDIuNzM1MDhDNS4xODk0IDMuNDcwMTcgMy44MjIyNyA3LjE0ODQ1IDMuODIyMjcgOS41MTQ2NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMTQuOTgyNCAyLjAxNDYzQzE2LjYzMTYgMi4wNTM5OSAxNy40NiAyLjE5OTIgMTguMTkzIDIuNzM1MDlDMTkuMTk4NSAzLjQ3MDE3IDIwLjU2NTYgNy4xNDg0NiAyMC41NjU2IDkuNTE0NjUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTEzLjk4NzQgMi4wMDE5MUMxNi4zMjQyIDIuMDEzODYgMTcuMzI1MyAyLjEwMDkxIDE4LjE5MjcgMi43MzUwOUMxOS4xOTgyIDMuNDcwMTcgMjAuNTY1MiA3LjMwNjY0IDIwLjU2NTIgOS42NzI4NUMxOS45ODA5IDkuNTE0NjUgMTkuMTcyNyA5LjUxNDY1IDE3Ljk5OTUgOS41MTQ2NUg1Ljk5OTUzQzQuODI2MjIgOS41MTQ2NSA0LjAxNzk1IDkuNTE0NjUgMy40MzM1OSA5LjY3MjkxQzMuNDMzNTkgNy4zMDY3MSA0LjgwMDg1IDMuNDcwMTcgNS44MDYzMyAyLjczNTA5QzYuNjczNzkgMi4xMDA5MSA3LjY3NDg4IDIuMDEzODYgMTAuMDExNyAyLjAwMTkxIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+Cjwvc3ZnPgo=)
+class CarBrokenIcon extends StatelessWidget {
+  /// Creates the `car` icon in the broken style.
+  const CarBrokenIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'car',
+    style: SizzleIconStyle.broken,
+    body:
+        r'''<path d="M18.6875 20.8431V18.4837C19.7835 18.4764 20.4976 18.4316 21.001 18.1572V20.8431C21.001 21.3883 21.001 21.661 20.8316 21.8304C20.6622 21.9998 20.3895 21.9998 19.8442 21.9998C19.2989 21.9998 19.0263 21.9998 18.8569 21.8304C18.6875 21.661 18.6875 21.3883 18.6875 20.8431Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M3 20.8431V18.1572C3.50341 18.4316 4.21747 18.4764 5.31348 18.4837V20.8431C5.31348 21.3883 5.31348 21.661 5.14408 21.8304C4.97468 21.9998 4.70203 21.9998 4.15674 21.9998C3.61145 21.9998 3.3388 21.9998 3.1694 21.8304C3 21.661 3 21.3883 3 20.8431Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M6 18.4854H18C19.8856 18.4854 20.8284 18.4854 21.4142 17.8285C22 17.1716 22 16.1144 22 14C22 11.8856 22 10.8284 21.4142 10.1715C20.8284 9.51465 19.8856 9.51465 18 9.51465H6C4.11438 9.51465 3.17157 9.51465 2.58579 10.1715C2 10.8284 2 11.8856 2 14C2 16.1144 2 17.1716 2.58579 17.8285C3.17157 18.4854 4.11438 18.4854 6 18.4854Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M6.25586 13C6.25586 13.4142 5.92007 13.75 5.50586 13.75C5.09165 13.75 4.75586 13.4142 4.75586 13C4.75586 12.5858 5.09165 12.25 5.50586 12.25C5.92007 12.25 6.25586 12.5858 6.25586 13Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M19.2734 13C19.2734 13.4142 18.9377 13.75 18.5234 13.75C18.1092 13.75 17.7734 13.4142 17.7734 13C17.7734 12.5858 18.1092 12.25 18.5234 12.25C18.9377 12.25 19.2734 12.5858 19.2734 13Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M8.98806 2.02769C7.61103 2.08261 6.86328 2.24643 6.19488 2.73508C5.1894 3.47017 3.82227 7.14845 3.82227 9.51465" stroke-linecap="round" stroke="currentColor"/>
+<path d="M14.9824 2.01463C16.6316 2.05399 17.46 2.1992 18.193 2.73509C19.1985 3.47017 20.5656 7.14846 20.5656 9.51465" stroke-linecap="round" stroke="currentColor"/>
+<path d="M13.9874 2.00191C16.3242 2.01386 17.3253 2.10091 18.1927 2.73509C19.1982 3.47017 20.5652 7.30664 20.5652 9.67285C19.9809 9.51465 19.1727 9.51465 17.9995 9.51465H5.99953C4.82622 9.51465 4.01795 9.51465 3.43359 9.67291C3.43359 7.30671 4.80085 3.47017 5.80633 2.73509C6.67379 2.10091 7.67488 2.01386 10.0117 2.00191" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

@@ -1,0 +1,70 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0xMiA2VjEwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik03LjUgMTlDOC4xNTUwMyAyMC43NDc4IDkuOTIyNDYgMjIgMTIgMjJDMTIuMjQ0NSAyMiAxMi40ODQ3IDIxLjk4MjcgMTIuNzE5MiAyMS45NDkyTTE1LjE5ODUgMjAuODM5M0MxNS43ODEgMjAuMzQyOCAxNi4yMzI5IDE5LjcxMjYgMTYuNSAxOSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNOS4xMDc0NSAyLjY3NDE0QzkuOTg0MTQgMi4yNDE4NyAxMC45NjQ5IDIgMTIgMkMxNS43Mjc0IDIgMTguNzQ5MSA1LjEzNjIzIDE4Ljc0OTEgOS4wMDQ5NlY5LjcwOTU3QzE4Ljc0OTEgMTAuNTU1MiAxOC45OTAzIDExLjM4MTggMTkuNDQyMiAxMi4wODU0TDIwLjU0OTYgMTMuODA5NUMyMS41NjEyIDE1LjM4NDMgMjAuNzg5IDE3LjUyNDkgMTkuMDI5NiAxOC4wMjI5QzE0LjQyNzMgMTkuMzI1NyA5LjU3Mjc0IDE5LjMyNTcgNC45NzAzNiAxOC4wMjI5QzMuMjExMDUgMTcuNTI0OSAyLjQzODgyIDE1LjM4NDMgMy40NTAzNiAxMy44MDk1TDQuNTU3OCAxMi4wODU0QzUuMDA5NzIgMTEuMzgxOCA1LjI1MDg3IDEwLjU1NTIgNS4yNTA4NyA5LjcwOTU3VjkuMDA0OTZDNS4yNTA4NyA3LjkzMDU4IDUuNDgzOTEgNi45MTI2OSA1LjkwMDM5IDYuMDAyNzciIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPC9zdmc+Cg==)
+class BellRingBrokenIcon extends StatelessWidget {
+  /// Creates the `bell-ring` icon in the broken style.
+  const BellRingBrokenIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'bell-ring',
+    style: SizzleIconStyle.broken,
+    body: r'''<path d="M12 6V10" stroke-linecap="round" stroke="currentColor"/>
+<path d="M7.5 19C8.15503 20.7478 9.92246 22 12 22C12.2445 22 12.4847 21.9827 12.7192 21.9492M15.1985 20.8393C15.781 20.3428 16.2329 19.7126 16.5 19" stroke-linecap="round" stroke="currentColor"/>
+<path d="M9.10745 2.67414C9.98414 2.24187 10.9649 2 12 2C15.7274 2 18.7491 5.13623 18.7491 9.00496V9.70957C18.7491 10.5552 18.9903 11.3818 19.4422 12.0854L20.5496 13.8095C21.5612 15.3843 20.789 17.5249 19.0296 18.0229C14.4273 19.3257 9.57274 19.3257 4.97036 18.0229C3.21105 17.5249 2.43882 15.3843 3.45036 13.8095L4.5578 12.0854C5.00972 11.3818 5.25087 10.5552 5.25087 9.70957V9.00496C5.25087 7.93058 5.48391 6.91269 5.90039 6.00277" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

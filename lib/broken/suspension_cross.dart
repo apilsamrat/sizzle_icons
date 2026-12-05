@@ -1,0 +1,77 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0yMSA0LjVWNi41QzIxIDYuOTY0NjYgMjEgNy4xOTY5OCAyMC45NjE2IDcuMzkwMThDMjAuODAzOCA4LjE4MzU2IDIwLjE4MzYgOC44MDM3NiAxOS4zOTAyIDguOTYxNTdDMTkuMTk3IDkgMTguOTY0NyA5IDE4LjUgOUMxOC4wMzUzIDkgMTcuODAzIDkgMTcuNjA5OCA4Ljk2MTU3QzE2LjgxNjQgOC44MDM3NiAxNi4xOTYyIDguMTgzNTYgMTYuMDM4NCA3LjM5MDE4QzE2IDcuMTk2OTggMTYgNi45NjQ2NiAxNiA2LjVWNC41QzE2IDQuMDM1MzQgMTYgMy44MDMwMiAxNi4wMzg0IDMuNjA5ODJDMTYuMTk2MiAyLjgxNjQ0IDE2LjgxNjQgMi4xOTYyNCAxNy42MDk4IDIuMDM4NDNDMTcuODAzIDIgMTguMDM1MyAyIDE4LjUgMkMxOC45NjQ3IDIgMTkuMTk3IDIgMTkuMzkwMiAyLjAzODQzQzIwLjE4MzYgMi4xOTYyNCAyMC44MDM4IDIuODE2NDQgMjAuOTYxNiAzLjYwOTgyQzIxIDMuODAzMDIgMjEgNC4wMzUzNCAyMSA0LjVaIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik04IDE3LjVWMTkuNUM4IDE5Ljk2NDcgOCAyMC4xOTcgNy45NjE1NyAyMC4zOTAyQzcuODAzNzYgMjEuMTgzNiA3LjE4MzU2IDIxLjgwMzggNi4zOTAxOCAyMS45NjE2QzYuMTk2OTggMjIgNS45NjQ2NiAyMiA1LjUgMjJDNS4wMzUzNCAyMiA0LjgwMzAyIDIyIDQuNjA5ODIgMjEuOTYxNkMzLjgxNjQ0IDIxLjgwMzggMy4xOTYyNCAyMS4xODM2IDMuMDM4NDMgMjAuMzkwMkMzIDIwLjE5NyAzIDE5Ljk2NDcgMyAxOS41VjE3LjVDMyAxNy4wMzUzIDMgMTYuODAzIDMuMDM4NDMgMTYuNjA5OEMzLjE5NjI0IDE1LjgxNjQgMy44MTY0NCAxNS4xOTYyIDQuNjA5ODIgMTUuMDM4NEM0LjgwMzAyIDE1IDUuMDM1MzQgMTUgNS41IDE1QzUuOTY0NjYgMTUgNi4xOTY5OCAxNSA2LjM5MDE4IDE1LjAzODRDNy4xODM1NiAxNS4xOTYyIDcuODAzNzYgMTUuODE2NCA3Ljk2MTU3IDE2LjYwOThDOCAxNi44MDMgOCAxNy4wMzUzIDggMTcuNVoiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE2IDE4LjVIOCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMTYgNS41SDgiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTEyIDhWNS41TTEyIDE4LjVWMTYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTE0IDEwTDEwIDE0IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0xMCAxMEwxNCAxNCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8cGF0aCBkPSJNMy4wMzg0MyA3LjM5MDE4QzMuMTk2MjQgOC4xODM1NiAzLjgxNjQ0IDguODAzNzYgNC42MDk4MiA4Ljk2MTU3QzQuODAzMDIgOSA1LjAzNTM0IDkgNS41IDlDNS45NjQ2NiA5IDYuMTk2OTggOSA2LjM5MDE4IDguOTYxNTdDNy4xODM1NiA4LjgwMzc2IDcuODAzNzYgOC4xODM1NiA3Ljk2MTU3IDcuMzkwMThDOCA3LjE5Njk4IDggNi45NjQ2NiA4IDYuNVY0LjVDOCA0LjAzNTM0IDggMy44MDMwMiA3Ljk2MTU3IDMuNjA5ODJDNy44MDM3NiAyLjgxNjQ0IDcuMTgzNTYgMi4xOTYyNCA2LjM5MDE4IDIuMDM4NDNDNi4xOTY5OCAyIDUuOTY0NjYgMiA1LjUgMkM1LjAzNTM0IDIgNC44MDMwMiAyIDQuNjA5ODIgMi4wMzg0M0MzLjgxNjQ0IDIuMTk2MjQgMy4xOTYyNCAyLjgxNjQ0IDMuMDM4NDMgMy42MDk4MkMzIDMuODAzMDIgMyA0LjAzNTM0IDMgNC41IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+CjxwYXRoIGQ9Ik0yMSAxOS41QzIxIDE5Ljk2NDcgMjEgMjAuMTk3IDIwLjk2MTYgMjAuMzkwMkMyMC44MDM4IDIxLjE4MzYgMjAuMTgzNiAyMS44MDM4IDE5LjM5MDIgMjEuOTYxNkMxOS4xOTcgMjIgMTguOTY0NyAyMiAxOC41IDIyQzE4LjAzNTMgMjIgMTcuODAzIDIyIDE3LjYwOTggMjEuOTYxNkMxNi44MTY0IDIxLjgwMzggMTYuMTk2MiAyMS4xODM2IDE2LjAzODQgMjAuMzkwMkMxNiAyMC4xOTcgMTYgMTkuOTY0NyAxNiAxOS41VjE3LjVDMTYgMTcuMDM1MyAxNiAxNi44MDMgMTYuMDM4NCAxNi42MDk4QzE2LjE5NjIgMTUuODE2NCAxNi44MTY0IDE1LjE5NjIgMTcuNjA5OCAxNS4wMzg0QzE3LjgwMyAxNSAxOC4wMzUzIDE1IDE4LjUgMTVDMTguOTY0NyAxNSAxOS4xOTcgMTUgMTkuMzkwMiAxNS4wMzg0QzIwLjE4MzYgMTUuMTk2MiAyMC44MDM4IDE1LjgxNjQgMjAuOTYxNiAxNi42MDk4IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2U9ImJsYWNrIi8+Cjwvc3ZnPgo=)
+class SuspensionCrossBrokenIcon extends StatelessWidget {
+  /// Creates the `suspension-cross` icon in the broken style.
+  const SuspensionCrossBrokenIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'suspension-cross',
+    style: SizzleIconStyle.broken,
+    body:
+        r'''<path d="M21 4.5V6.5C21 6.96466 21 7.19698 20.9616 7.39018C20.8038 8.18356 20.1836 8.80376 19.3902 8.96157C19.197 9 18.9647 9 18.5 9C18.0353 9 17.803 9 17.6098 8.96157C16.8164 8.80376 16.1962 8.18356 16.0384 7.39018C16 7.19698 16 6.96466 16 6.5V4.5C16 4.03534 16 3.80302 16.0384 3.60982C16.1962 2.81644 16.8164 2.19624 17.6098 2.03843C17.803 2 18.0353 2 18.5 2C18.9647 2 19.197 2 19.3902 2.03843C20.1836 2.19624 20.8038 2.81644 20.9616 3.60982C21 3.80302 21 4.03534 21 4.5Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M8 17.5V19.5C8 19.9647 8 20.197 7.96157 20.3902C7.80376 21.1836 7.18356 21.8038 6.39018 21.9616C6.19698 22 5.96466 22 5.5 22C5.03534 22 4.80302 22 4.60982 21.9616C3.81644 21.8038 3.19624 21.1836 3.03843 20.3902C3 20.197 3 19.9647 3 19.5V17.5C3 17.0353 3 16.803 3.03843 16.6098C3.19624 15.8164 3.81644 15.1962 4.60982 15.0384C4.80302 15 5.03534 15 5.5 15C5.96466 15 6.19698 15 6.39018 15.0384C7.18356 15.1962 7.80376 15.8164 7.96157 16.6098C8 16.803 8 17.0353 8 17.5Z" stroke-linecap="round" stroke="currentColor"/>
+<path d="M16 18.5H8" stroke-linecap="round" stroke="currentColor"/>
+<path d="M16 5.5H8" stroke-linecap="round" stroke="currentColor"/>
+<path d="M12 8V5.5M12 18.5V16" stroke-linecap="round" stroke="currentColor"/>
+<path d="M14 10L10 14" stroke-linecap="round" stroke="currentColor"/>
+<path d="M10 10L14 14" stroke-linecap="round" stroke="currentColor"/>
+<path d="M3.03843 7.39018C3.19624 8.18356 3.81644 8.80376 4.60982 8.96157C4.80302 9 5.03534 9 5.5 9C5.96466 9 6.19698 9 6.39018 8.96157C7.18356 8.80376 7.80376 8.18356 7.96157 7.39018C8 7.19698 8 6.96466 8 6.5V4.5C8 4.03534 8 3.80302 7.96157 3.60982C7.80376 2.81644 7.18356 2.19624 6.39018 2.03843C6.19698 2 5.96466 2 5.5 2C5.03534 2 4.80302 2 4.60982 2.03843C3.81644 2.19624 3.19624 2.81644 3.03843 3.60982C3 3.80302 3 4.03534 3 4.5" stroke-linecap="round" stroke="currentColor"/>
+<path d="M21 19.5C21 19.9647 21 20.197 20.9616 20.3902C20.8038 21.1836 20.1836 21.8038 19.3902 21.9616C19.197 22 18.9647 22 18.5 22C18.0353 22 17.803 22 17.6098 21.9616C16.8164 21.8038 16.1962 21.1836 16.0384 20.3902C16 20.197 16 19.9647 16 19.5V17.5C16 17.0353 16 16.803 16.0384 16.6098C16.1962 15.8164 16.8164 15.1962 17.6098 15.0384C17.803 15 18.0353 15 18.5 15C18.9647 15 19.197 15 19.3902 15.0384C20.1836 15.1962 20.8038 15.8164 20.9616 16.6098" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

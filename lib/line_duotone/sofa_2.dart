@@ -1,0 +1,71 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTE5Ljk5OTkgMTBDMTkuOTk5OSA5LjA3MDY5IDE5Ljk5OTkgOC42MDYwMyAxOS45MjMgOC4yMTk2NEMxOS42MDc0IDYuNjMyODggMTguMzY3IDUuMzkyNDkgMTYuNzgwMiA1LjA3Njg2QzE2LjM5MzggNSAxNS45MjkyIDUgMTQuOTk5OSA1SDExLjk5OTlNMTEuOTk5OSA1SDguOTk5ODhDOC4wNzA1NyA1IDcuNjA1OTEgNSA3LjIxOTUyIDUuMDc2ODZDNS42MzI3NiA1LjM5MjQ5IDQuMzkyMzYgNi42MzI4OCA0LjA3Njc0IDguMjE5NjRDNCA4LjYwNTQzIDQgOS4wNjkyMyA0IDkuOTk1NjJWMTBNMTEuOTk5OSA1TDEyIDE0TTIwIDE5VjE4TTQgMTlWMTgiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZT0iYmxhY2siLz4KPHBhdGggZD0iTTUuNTU1NTYgMThIMTguNDQ0NEMyMC40MDgxIDE4IDIyIDE2LjQwODEgMjIgMTQuNDQ0NFYxMkMyMiAxMC44OTU0IDIxLjEwNDYgMTAgMjAgMTBDMTguODk1NCAxMCAxOCAxMC44OTU0IDE4IDEyVjEzLjJDMTggMTMuNjQxOCAxNy42NDE4IDE0IDE3LjIgMTRIMTJINi44QzYuMzU4MTcgMTQgNiAxMy42NDE4IDYgMTMuMlYxMkM2IDEwLjg5NTQgNS4xMDQ1NyAxMCA0IDEwQzIuODk1NDMgMTAgMiAxMC44OTU0IDIgMTJWMTQuNDQ0NEMyIDE2LjQwODEgMy41OTE4OCAxOCA1LjU1NTU2IDE4WiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlPSJibGFjayIvPgo8L3N2Zz4K)
+class Sofa2LineDuotoneIcon extends StatelessWidget {
+  /// Creates the `sofa-2` icon in the lineDuotone style.
+  const Sofa2LineDuotoneIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'sofa-2',
+    style: SizzleIconStyle.lineDuotone,
+    body:
+        r'''<path d="M5.55556 18H18.4444C20.4081 18 22 16.4081 22 14.4444V12C22 10.8954 21.1046 10 20 10C18.8954 10 18 10.8954 18 12V13.2C18 13.6418 17.6418 14 17.2 14H12H6.8C6.35817 14 6 13.6418 6 13.2V12C6 10.8954 5.10457 10 4 10C2.89543 10 2 10.8954 2 12V14.4444C2 16.4081 3.59188 18 5.55556 18Z" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>''',
+    accent:
+        r'''<path opacity="0.5" d="M19.9999 10C19.9999 9.07069 19.9999 8.60603 19.923 8.21964C19.6074 6.63288 18.367 5.39249 16.7802 5.07686C16.3938 5 15.9292 5 14.9999 5H11.9999M11.9999 5H8.99988C8.07057 5 7.60591 5 7.21952 5.07686C5.63276 5.39249 4.39236 6.63288 4.07674 8.21964C4 8.60543 4 9.06923 4 9.99562V10M11.9999 5L12 14M20 19V18M4 19V18" stroke-linecap="round" stroke="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

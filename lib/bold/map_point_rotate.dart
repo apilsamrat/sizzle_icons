@@ -1,0 +1,71 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik0yLjU3MzI0IDE0LjQxMjFDMi44OTc4MyAxNC4xNTQ5IDMuMzY5NjggMTQuMjA5NyAzLjYyNjk1IDE0LjUzNDJDMy44ODQxOSAxNC44NTg4IDMuODI5NTQgMTUuMzMwNyAzLjUwNDg4IDE1LjU4NzlDMi45MzE0MiAxNi4wNDIzIDIuNzUwMDEgMTYuNDQzMSAyLjc1IDE2Ljc1QzIuNzUgMTYuOTkzIDIuODYwMDcgMTcuMjg4MyAzLjE5MDQzIDE3LjYyOTlDMy41MjQxNyAxNy45NzQ5IDQuMDQ2MTMgMTguMzI1NiA0Ljc1NTg2IDE4LjY0NzVDNi4wMTAwNyAxOS4yMTYyIDcuNzQzNzMgMTkuNjQ2MyA5Ljc1IDE5LjgzNFYxOS4zNzVDOS43NTAwMSAxOS4wODA3IDkuOTIyNDYgMTguODE0IDEwLjE5MDQgMTguNjkyNEMxMC40NTg0IDE4LjU3MDkgMTAuNzcyNyAxOC42MTY4IDEwLjk5NDEgMTguODEwNUwxMi40OTQxIDIwLjEyM0MxMi42NTY4IDIwLjI2NTUgMTIuNzUgMjAuNDcxMyAxMi43NSAyMC42ODc1QzEyLjc1IDIwLjkwMzcgMTIuNjU2OCAyMS4xMDk1IDEyLjQ5NDEgMjEuMjUyTDEwLjk5NDEgMjIuNTY0NUMxMC43NzI3IDIyLjc1ODIgMTAuNDU4NCAyMi44MDQxIDEwLjE5MDQgMjIuNjgyNkM5LjkyMjQ1IDIyLjU2MSA5Ljc1IDIyLjI5NDMgOS43NSAyMlYyMS4zNDA4QzcuNTY1MTIgMjEuMTQ5MSA1LjYwOTAyIDIwLjY4MDkgNC4xMzU3NCAyMC4wMTI3QzMuMzIyMTIgMTkuNjQzNiAyLjYyMDQ3IDE5LjE5ODIgMi4xMTIzIDE4LjY3MjlDMS42MDA2OCAxOC4xNDM5IDEuMjUgMTcuNDk0IDEuMjUgMTYuNzVDMS4yNTAwMSAxNS43OTk5IDEuODE2MzQgMTUuMDExOSAyLjU3MzI0IDE0LjQxMjFaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMjAuMzczIDE0LjUzNDJDMjAuNjMwMyAxNC4yMDk3IDIxLjEwMjIgMTQuMTU0OSAyMS40MjY4IDE0LjQxMjFDMjIuMTgzNyAxNS4wMTE5IDIyLjc1IDE1Ljc5OTkgMjIuNzUgMTYuNzVDMjIuNzUgMTguMTI4MSAyMS41ODE3IDE5LjE2MDggMjAuMjAzMSAxOS44NTE2QzE4Ljc2MTQgMjAuNTczOSAxNi43OTA1IDIxLjA4NTEgMTQuNTc1MiAyMS4zMDk2QzE0LjE2MzMgMjEuMzUxMSAxMy43OTU3IDIxLjA1MDYgMTMuNzUzOSAyMC42Mzg3QzEzLjcxMjQgMjAuMjI2NyAxNC4wMTI4IDE5Ljg1OTEgMTQuNDI0OCAxOS44MTc0QzE2LjUyMjEgMTkuNjA0OCAxOC4zMDEzIDE5LjEyNyAxOS41MzEyIDE4LjUxMDdDMjAuODI0NCAxNy44NjI3IDIxLjI1IDE3LjIwNjYgMjEuMjUgMTYuNzVDMjEuMjUgMTYuNDQzMSAyMS4wNjg2IDE2LjA0MjMgMjAuNDk1MSAxNS41ODc5QzIwLjE3MDUgMTUuMzMwNyAyMC4xMTU4IDE0Ljg1ODggMjAuMzczIDE0LjUzNDJaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMTIgMkMxNS4zMTM3IDIgMTggNC43MzQzOCAxOCA4LjEwNzQyQzE4IDExLjQ1MzkgMTYuMDg1MyAxNS4zNTkyIDEzLjA5NzcgMTYuNzU1OUMxMi40MDExIDE3LjA4MTQgMTEuNTk4OSAxNy4wODE0IDEwLjkwMjMgMTYuNzU1OUM3LjkxNDc1IDE1LjM1OTIgNiAxMS40NTM5IDYgOC4xMDc0MkM2LjAwMDAzIDQuNzM0MzggOC42ODYzMSAyIDEyIDJaTTEyIDZDMTAuODk1NCA2IDEwIDYuODk1NDMgMTAgOEMxMCA5LjEwNDU3IDEwLjg5NTQgMTAgMTIgMTBDMTMuMTA0NiAxMCAxNCA5LjEwNDU3IDE0IDhDMTQgNi44OTU0MyAxMy4xMDQ2IDYgMTIgNloiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K)
+class MapPointRotateBoldIcon extends StatelessWidget {
+  /// Creates the `map-point-rotate` icon in the bold style.
+  const MapPointRotateBoldIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'map-point-rotate',
+    style: SizzleIconStyle.bold,
+    body:
+        r'''<path d="M2.57324 14.4121C2.89783 14.1549 3.36968 14.2097 3.62695 14.5342C3.88419 14.8588 3.82954 15.3307 3.50488 15.5879C2.93142 16.0423 2.75001 16.4431 2.75 16.75C2.75 16.993 2.86007 17.2883 3.19043 17.6299C3.52417 17.9749 4.04613 18.3256 4.75586 18.6475C6.01007 19.2162 7.74373 19.6463 9.75 19.834V19.375C9.75001 19.0807 9.92246 18.814 10.1904 18.6924C10.4584 18.5709 10.7727 18.6168 10.9941 18.8105L12.4941 20.123C12.6568 20.2655 12.75 20.4713 12.75 20.6875C12.75 20.9037 12.6568 21.1095 12.4941 21.252L10.9941 22.5645C10.7727 22.7582 10.4584 22.8041 10.1904 22.6826C9.92245 22.561 9.75 22.2943 9.75 22V21.3408C7.56512 21.1491 5.60902 20.6809 4.13574 20.0127C3.32212 19.6436 2.62047 19.1982 2.1123 18.6729C1.60068 18.1439 1.25 17.494 1.25 16.75C1.25001 15.7999 1.81634 15.0119 2.57324 14.4121Z" fill="currentColor"/>
+<path d="M20.373 14.5342C20.6303 14.2097 21.1022 14.1549 21.4268 14.4121C22.1837 15.0119 22.75 15.7999 22.75 16.75C22.75 18.1281 21.5817 19.1608 20.2031 19.8516C18.7614 20.5739 16.7905 21.0851 14.5752 21.3096C14.1633 21.3511 13.7957 21.0506 13.7539 20.6387C13.7124 20.2267 14.0128 19.8591 14.4248 19.8174C16.5221 19.6048 18.3013 19.127 19.5312 18.5107C20.8244 17.8627 21.25 17.2066 21.25 16.75C21.25 16.4431 21.0686 16.0423 20.4951 15.5879C20.1705 15.3307 20.1158 14.8588 20.373 14.5342Z" fill="currentColor"/>
+<path d="M12 2C15.3137 2 18 4.73438 18 8.10742C18 11.4539 16.0853 15.3592 13.0977 16.7559C12.4011 17.0814 11.5989 17.0814 10.9023 16.7559C7.91475 15.3592 6 11.4539 6 8.10742C6.00003 4.73438 8.68631 2 12 2ZM12 6C10.8954 6 10 6.89543 10 8C10 9.10457 10.8954 10 12 10C13.1046 10 14 9.10457 14 8C14 6.89543 13.1046 6 12 6Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}

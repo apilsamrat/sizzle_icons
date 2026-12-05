@@ -1,0 +1,72 @@
+// Generated from packages/core/svgs. Do not edit.
+// ignore_for_file: public_member_api_docs
+
+import 'package:flutter/widgets.dart';
+
+import '../src/sizzle_icon.dart';
+import '../src/sizzle_icon_data.dart';
+import '../src/sizzle_icon_style.dart';
+import '../src/sizzle_provider.dart';
+
+/// ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIj48cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIGZpbGw9IiNGRkYiIC8+CjxwYXRoIGQ9Ik05IDEuMjVDNi4zNzY2NSAxLjI1IDQuMjUgMy4zNzY2NSA0LjI1IDZDNC4yNSA4LjYyMzM1IDYuMzc2NjUgMTAuNzUgOSAxMC43NUMxMS42MjM0IDEwLjc1IDEzLjc1IDguNjIzMzUgMTMuNzUgNkMxMy43NSAzLjM3NjY1IDExLjYyMzQgMS4yNSA5IDEuMjVaTTUuNzUgNkM1Ljc1IDQuMjA1MDcgNy4yMDUwNyAyLjc1IDkgMi43NUMxMC43OTQ5IDIuNzUgMTIuMjUgNC4yMDUwNyAxMi4yNSA2QzEyLjI1IDcuNzk0OTMgMTAuNzk0OSA5LjI1IDkgOS4yNUM3LjIwNTA3IDkuMjUgNS43NSA3Ljc5NDkzIDUuNzUgNloiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMTUgMi4yNUMxNC41ODU4IDIuMjUgMTQuMjUgMi41ODU3OSAxNC4yNSAzQzE0LjI1IDMuNDE0MjEgMTQuNTg1OCAzLjc1IDE1IDMuNzVDMTYuMjQyNiAzLjc1IDE3LjI1IDQuNzU3MzYgMTcuMjUgNkMxNy4yNSA3LjI0MjY0IDE2LjI0MjYgOC4yNSAxNSA4LjI1QzE0LjU4NTggOC4yNSAxNC4yNSA4LjU4NTc5IDE0LjI1IDlDMTQuMjUgOS40MTQyMSAxNC41ODU4IDkuNzUgMTUgOS43NUMxNy4wNzExIDkuNzUgMTguNzUgOC4wNzEwNyAxOC43NSA2QzE4Ljc1IDMuOTI4OTMgMTcuMDcxMSAyLjI1IDE1IDIuMjVaIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMy42NzgxNSAxMy41MjA0QzUuMDc3NTIgMTIuNzIwOCA2Ljk2MDY3IDEyLjI1IDkgMTIuMjVDMTEuMDM5MyAxMi4yNSAxMi45MjI1IDEyLjcyMDggMTQuMzIxOSAxMy41MjA0QzE1LjcgMTQuMzA3OSAxNi43NSAxNS41MTAxIDE2Ljc1IDE3QzE2Ljc1IDE4LjQ4OTkgMTUuNyAxOS42OTIxIDE0LjMyMTkgMjAuNDc5NkMxMi45MjI1IDIxLjI3OTIgMTEuMDM5MyAyMS43NSA5IDIxLjc1QzYuOTYwNjcgMjEuNzUgNS4wNzc1MiAyMS4yNzkyIDMuNjc4MTUgMjAuNDc5NkMyLjMgMTkuNjkyMSAxLjI1IDE4LjQ4OTkgMS4yNSAxN0MxLjI1IDE1LjUxMDEgMi4zIDE0LjMwNzkgMy42NzgxNSAxMy41MjA0Wk00LjQyMjM2IDE0LjgyMjhDMy4yNjcwMSAxNS40ODMgMi43NSAxNi4yODA3IDIuNzUgMTdDMi43NSAxNy43MTkzIDMuMjY3MDEgMTguNTE3IDQuNDIyMzYgMTkuMTc3MkM1LjU1NjQ5IDE5LjgyNTMgNy4xNzMzNCAyMC4yNSA5IDIwLjI1QzEwLjgyNjcgMjAuMjUgMTIuNDQzNSAxOS44MjUzIDEzLjU3NzYgMTkuMTc3MkMxNC43MzMgMTguNTE3IDE1LjI1IDE3LjcxOTMgMTUuMjUgMTdDMTUuMjUgMTYuMjgwNyAxNC43MzMgMTUuNDgzIDEzLjU3NzYgMTQuODIyOEMxMi40NDM1IDE0LjE3NDcgMTAuODI2NyAxMy43NSA5IDEzLjc1QzcuMTczMzQgMTMuNzUgNS41NTY0OSAxNC4xNzQ3IDQuNDIyMzYgMTQuODIyOFoiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBmaWxsPSJibGFjayIvPgo8cGF0aCBkPSJNMTguMTYwNyAxMy4yNjc0QzE3Ljc1NjEgMTMuMTc4NyAxNy4zNTYxIDEzLjQzNDcgMTcuMjY3NCAxMy44MzkzQzE3LjE3ODcgMTQuMjQzOSAxNy40MzQ3IDE0LjY0MzkgMTcuODM5MyAxNC43MzI2QzE4LjYzMTcgMTQuOTA2NCAxOS4yNjQ5IDE1LjIwNDggMTkuNjgyOSAxNS41NDY4QzIwLjEwMTQgMTUuODg5MiAyMC4yNSAxNi4yMjM3IDIwLjI1IDE2LjVDMjAuMjUgMTYuNzUwNyAyMC4xMjk0IDE3LjA0NSAxOS43OTY5IDE3LjM1MzlDMTkuNDYyIDE3LjY2NSAxOC45NDc1IDE3Ljk1MjQgMTguMjgzOCAxOC4xNTIzQzE3Ljg4NzEgMTguMjcxNyAxNy42NjI0IDE4LjY5IDE3Ljc4MTggMTkuMDg2N0MxNy45MDEzIDE5LjQ4MzMgMTguMzE5NiAxOS43MDggMTguNzE2MiAxOS41ODg2QzE5LjUzODggMTkuMzQwOSAyMC4yNzQzIDE4Ljk1NzggMjAuODE3OCAxOC40NTI5QzIxLjM2MzcgMTcuOTQ1NyAyMS43NSAxNy4yNzg2IDIxLjc1IDE2LjVDMjEuNzUgMTUuNjM1MiAyMS4yNzU4IDE0LjkxMiAyMC42MzI4IDE0LjM4NTlDMTkuOTg5MyAxMy44NTkzIDE5LjEyMjUgMTMuNDc4MyAxOC4xNjA3IDEzLjI2NzRaIiBmaWxsPSJibGFjayIvPgo8L3N2Zz4K)
+class UsersGroupRoundedOutlineIcon extends StatelessWidget {
+  /// Creates the `users-group-rounded` icon in the outline style.
+  const UsersGroupRoundedOutlineIcon({
+    super.key,
+    this.size,
+    this.color,
+    this.strokeWidth,
+    this.secondaryColor,
+    this.secondaryOpacity,
+    this.semanticLabel,
+    this.isolated = false,
+  });
+
+  /// Width and height.
+  final double? size;
+
+  /// Primary color.
+  final Color? color;
+
+  /// Stroke width for stroked styles.
+  final double? strokeWidth;
+
+  /// Accent color for duotone styles.
+  final Color? secondaryColor;
+
+  /// Accent opacity for duotone styles, from 0 to 1.
+  final double? secondaryOpacity;
+
+  /// Accessibility label.
+  final String? semanticLabel;
+
+  /// When true, ignores [SizzleProvider] and [IconTheme].
+  final bool isolated;
+
+  /// Static payload for composition with [SizzleIcon].
+  static const data = SizzleIconData(
+    name: 'users-group-rounded',
+    style: SizzleIconStyle.outline,
+    body:
+        r'''<path d="M9 1.25C6.37665 1.25 4.25 3.37665 4.25 6C4.25 8.62335 6.37665 10.75 9 10.75C11.6234 10.75 13.75 8.62335 13.75 6C13.75 3.37665 11.6234 1.25 9 1.25ZM5.75 6C5.75 4.20507 7.20507 2.75 9 2.75C10.7949 2.75 12.25 4.20507 12.25 6C12.25 7.79493 10.7949 9.25 9 9.25C7.20507 9.25 5.75 7.79493 5.75 6Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+<path d="M15 2.25C14.5858 2.25 14.25 2.58579 14.25 3C14.25 3.41421 14.5858 3.75 15 3.75C16.2426 3.75 17.25 4.75736 17.25 6C17.25 7.24264 16.2426 8.25 15 8.25C14.5858 8.25 14.25 8.58579 14.25 9C14.25 9.41421 14.5858 9.75 15 9.75C17.0711 9.75 18.75 8.07107 18.75 6C18.75 3.92893 17.0711 2.25 15 2.25Z" fill="currentColor"/>
+<path d="M3.67815 13.5204C5.07752 12.7208 6.96067 12.25 9 12.25C11.0393 12.25 12.9225 12.7208 14.3219 13.5204C15.7 14.3079 16.75 15.5101 16.75 17C16.75 18.4899 15.7 19.6921 14.3219 20.4796C12.9225 21.2792 11.0393 21.75 9 21.75C6.96067 21.75 5.07752 21.2792 3.67815 20.4796C2.3 19.6921 1.25 18.4899 1.25 17C1.25 15.5101 2.3 14.3079 3.67815 13.5204ZM4.42236 14.8228C3.26701 15.483 2.75 16.2807 2.75 17C2.75 17.7193 3.26701 18.517 4.42236 19.1772C5.55649 19.8253 7.17334 20.25 9 20.25C10.8267 20.25 12.4435 19.8253 13.5776 19.1772C14.733 18.517 15.25 17.7193 15.25 17C15.25 16.2807 14.733 15.483 13.5776 14.8228C12.4435 14.1747 10.8267 13.75 9 13.75C7.17334 13.75 5.55649 14.1747 4.42236 14.8228Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+<path d="M18.1607 13.2674C17.7561 13.1787 17.3561 13.4347 17.2674 13.8393C17.1787 14.2439 17.4347 14.6439 17.8393 14.7326C18.6317 14.9064 19.2649 15.2048 19.6829 15.5468C20.1014 15.8892 20.25 16.2237 20.25 16.5C20.25 16.7507 20.1294 17.045 19.7969 17.3539C19.462 17.665 18.9475 17.9524 18.2838 18.1523C17.8871 18.2717 17.6624 18.69 17.7818 19.0867C17.9013 19.4833 18.3196 19.708 18.7162 19.5886C19.5388 19.3409 20.2743 18.9578 20.8178 18.4529C21.3637 17.9457 21.75 17.2786 21.75 16.5C21.75 15.6352 21.2758 14.912 20.6328 14.3859C19.9893 13.8593 19.1225 13.4783 18.1607 13.2674Z" fill="currentColor"/>''',
+  );
+
+  SizzleIconData get _data => data;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizzleIcon(
+      _data,
+      size: size,
+      color: color,
+      strokeWidth: strokeWidth,
+      secondaryColor: secondaryColor,
+      secondaryOpacity: secondaryOpacity,
+      semanticLabel: semanticLabel,
+      isolated: isolated,
+    );
+  }
+}
