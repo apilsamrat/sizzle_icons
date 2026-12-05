@@ -1,0 +1,46 @@
+name: sizzle_icons
+description: SizzleIcons — 1,692 Flutter icons in six styles (SVG widgets with size, color, stroke width, and duotone controls, plus TTF IconData fonts).
+version: 1.0.0
+homepage: https://apilpoudel.com.np
+repository: https://github.com/apilsamrat/sizzle_icons
+issue_tracker: https://github.com/apilsamrat/sizzle_icons/issues
+topics:
+  - icons
+  - svg
+  - ui
+  - design
+  - flutter-icons
+screenshots:
+  - description: 'Exhaustive gallery: all 1,692 icons with live style, color, and duotone controls.'
+    path: screenshots/gallery.png
+  - description: 'Bold duotone icons with a separate accent color.'
+    path: screenshots/duotone.png
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  fonts:
+    - family: SizzleIconsLinear
+      fonts:
+        - asset: assets/fonts/sizzle_icons_linear.ttf
+    - family: SizzleIconsBroken
+      fonts:
+        - asset: assets/fonts/sizzle_icons_broken.ttf
+    - family: SizzleIconsOutline
+      fonts:
+        - asset: assets/fonts/sizzle_icons_outline.ttf
+    - family: SizzleIconsBold
+      fonts:
+        - asset: assets/fonts/sizzle_icons_bold.ttf
